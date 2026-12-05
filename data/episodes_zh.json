@@ -1,13 +1,232 @@
 [
   {
-    "arc": "EP 1. 停滞的怀表主人",
-    "title": "第1集《停在11点59分的表》",
+    "arc": "EP 1. 停滞怀表的主人",
+    "title": "第1话 《停在11点59分的钟表》",
     "levels": {
       "beginner": {
+        "chunkDesc": "初次见面却觉得对方很眼熟时使用的常用表达。‘-(으)ㄴ 적 있어요?’用于询问过去是否有过某种经历。我们以前见过面吗？",
+        "vocabDict": {
+          "골목": {
+            "word": "골목",
+            "pron": "gol-mok",
+            "pos": "名词",
+            "meaning": "小巷，胡同",
+            "example": "골목 끝에 작은 카페가 있어요.",
+            "exampleTrans": "小巷尽头有一家小咖啡馆。"
+          },
+          "책방": {
+            "word": "책방",
+            "pron": "chaek-bang",
+            "pos": "名词",
+            "meaning": "书店",
+            "example": "책방에서 책을 한 권 샀어요.",
+            "exampleTrans": "在书店买了一本书。"
+          },
+          "서림": {
+            "word": "서림",
+            "pron": "seo-rim",
+            "pos": "名词",
+            "meaning": "书林（书店的旧称）",
+            "example": "그 서림은 역사가 오래되었어요.",
+            "exampleTrans": "那家书林历史悠久。"
+          },
+          "주인": {
+            "word": "주인",
+            "pron": "ju-in",
+            "pos": "名词",
+            "meaning": "主人，店主",
+            "example": "이 가게 주인이 아주 친절해요.",
+            "exampleTrans": "这家店的主人非常亲切。"
+          },
+          "고장 난": {
+            "word": "고장 나다",
+            "pron": "go-jang na-da",
+            "pos": "动词",
+            "meaning": "坏掉，出故障",
+            "example": "시계가 고장 나서 멈췄어요.",
+            "exampleTrans": "表坏了所以停了。"
+          },
+          "멈춰": {
+            "word": "멈추다",
+            "pron": "meom-chu-da",
+            "pos": "动词",
+            "meaning": "停下，停止",
+            "example": "차가 신호등 앞에 멈췄어요.",
+            "exampleTrans": "车停在红绿灯前了。"
+          },
+          "움직여요": {
+            "word": "움직이다",
+            "pron": "um-ji-gi-da",
+            "pos": "动词",
+            "meaning": "动，运转",
+            "example": "시계 침이 다시 움직여요.",
+            "exampleTrans": "表针又转动起来了。"
+          },
+          "주워요": {
+            "word": "줍다",
+            "pron": "jup-da",
+            "pos": "动词",
+            "meaning": "捡起，拾起",
+            "example": "길에서 동전을 주웠어요.",
+            "exampleTrans": "在路上捡到了一枚硬币。"
+          },
+          "돌아가셨어요": {
+            "word": "돌아가시다",
+            "pron": "do-ra-ga-si-da",
+            "pos": "动词",
+            "meaning": "去世，逝世（敬语）",
+            "example": "할아버지는 작년에 돌아가셨어요.",
+            "exampleTrans": "爷爷是去年去世的。"
+          },
+          "빛나요": {
+            "word": "빛나다",
+            "pron": "bin-na-da",
+            "pos": "动词",
+            "meaning": "发光，闪耀",
+            "example": "밤하늘에 별이 빛나요.",
+            "exampleTrans": "夜空中繁星闪烁。"
+          },
+          "자정에": {
+            "word": "자정",
+            "pron": "ja-jeong",
+            "pos": "名词",
+            "meaning": "在子夜，在半夜12点",
+            "example": "자정에 종소리가 울렸어요.",
+            "exampleTrans": "午夜时分响起了钟声。"
+          }
+        },
+        "expressions": [
+          {
+            "ko": "-아요/어요 (비가 와요 / 문을 열어요)",
+            "pron": "-a-yo / -eo-yo",
+            "meaning": "韩语最基础的非格式体尊敬阶终结词尾，用于陈述或询问现在的状态或动作。阳性元音（ㅏ, ㅗ）后接‘-아요’，阴性元音接‘-어요’，‘하다’变为‘해요’。",
+            "examples": [
+              {
+                "ko": "지금 밖에는 비가 와요.",
+                "trans": "现在外面下着雨。"
+              },
+              {
+                "ko": "아침마다 문을 열어요.",
+                "trans": "每天早晨开门。"
+              }
+            ]
+          },
+          {
+            "ko": "-고 있어요 (책을 읽고 있어요)",
+            "pron": "-go i-sseo-yo",
+            "meaning": "表示动作正在进行，相当于汉语的‘正在……’。接在动词词干后，无论有无收音均直接加‘-고 있어요’。",
+            "examples": [
+              {
+                "ko": "친구를 기다리고 있어요.",
+                "trans": "我正在等朋友。"
+              },
+              {
+                "ko": "조용히 음악을 듣고 있어요.",
+                "trans": "正静静地听着音乐。"
+              }
+            ]
+          },
+          {
+            "ko": "-아/어도 돼요? (잠깐 들어가도 돼요?)",
+            "pron": "-a/eo-do dwae-yo?",
+            "meaning": "表示征求对方的许可或同意，相当于‘可以……吗？’。在动词词干后根据元音连接‘-아/어도 돼요?’。",
+            "examples": [
+              {
+                "ko": "여기 앉아도 돼요?",
+                "trans": "可以坐在这里吗？"
+              },
+              {
+                "ko": "이 책을 지금 봐도 돼요?",
+                "trans": "现在可以看这本书吗？"
+              }
+            ]
+          },
+          {
+            "ko": "-(으)ㄴ 적 있어요? (우리 전에 만난 적 있어요?)",
+            "pron": "-(eu)n jeok i-sseo-yo?",
+            "meaning": "表示询问过去是否曾有过某种经历或经验，相当于‘曾经……过吗？’。词干有收音用‘-은 적 있어요?’，无收音用‘-ㄴ 적 있어요?’。",
+            "examples": [
+              {
+                "ko": "한국에 가 본 적 있어요?",
+                "trans": "你去过韩国吗？"
+              },
+              {
+                "ko": "이 음식을 먹은 적 있어요?",
+                "trans": "你吃过这个食物吗？"
+              }
+            ]
+          },
+          {
+            "ko": "-아/어 보여요 (조금 피곤해 보여요)",
+            "pron": "-a/eo bo-yeo-yo",
+            "meaning": "表示根据外表推测某种状态，相当于‘看起来……’。接在形容词词干后使用。",
+            "examples": [
+              {
+                "ko": "오늘 기분이 좋아 보여요.",
+                "trans": "今天看起来心情很好。"
+              },
+              {
+                "ko": "그 옷이 참 따뜻해 보여요.",
+                "trans": "那件衣服看起来真暖和。"
+              }
+            ]
+          }
+        ],
+        "roleplay": {
+          "situation": "走进一家深夜书店，感觉眼前这位戴眼镜的店主十分眼熟，你轻声向他询问：",
+          "ko": "저기요… 우리 전에 만난 적 있어요?",
+          "pron": "jeo-gi-yo… u-ri jeo-ne man-nan jeok i-sseo-yo?"
+        },
+        "quiz": [
+          {
+            "question": "文中说明‘서림’是什么意思？",
+            "options": [
+              "书店的古称",
+              "古代的钟表店",
+              "火车站的旧名",
+              "雨伞的名字"
+            ],
+            "answer": 0,
+            "explanation": "文中第16句明确提到：‘서림’은 ‘책방’의 옛날 말이에요（‘书林’是‘书店’的古称）。"
+          },
+          {
+            "question": "瑞妍的怀表原本停在几点几分？",
+            "options": [
+              "11点50分",
+              "12点00分",
+              "11点59分",
+              "12点01分"
+            ],
+            "answer": 2,
+            "explanation": "文中第36句写道：‘시계는 11시 59분에 멈춰 있어요’（表停在11点59分）。"
+          },
+          {
+            "question": "如果想要礼貌征求许可说‘可以坐在这里吗？’，应该使用哪个表达？",
+            "options": [
+              "여기 앉고 있어요?",
+              "여기 앉아도 돼요?",
+              "여기 앉은 적 있어요?",
+              "여기 앉아 보여요?"
+            ],
+            "answer": 1,
+            "explanation": "‘-아/어도 돼요?’用于征询许可，意为‘可以……吗？’，因此‘여기 앉아도 돼요?’正确。"
+          },
+          {
+            "question": "当道润摸到发光的表时，眼前看到了什么场景？",
+            "options": [
+              "繁华的现代百货商店",
+              "100年前下雨的京城站",
+              "阳光明媚的大学校园",
+              "奶奶曾经住过的老宅"
+            ],
+            "answer": 1,
+            "explanation": "文中第50-52句描述了道润眼前看到了‘비 오는 기차역’、‘경성역’以及‘100년 전의 서울역’。"
+          }
+        ],
         "sentences": [
           {
             "ko": "밤 11시 50분이에요.",
-            "ruby": "밤|bam 11시|sip-il-si 50분이에요|o-sip-bun-i-e-yo",
+            "ruby": "밤|bam 11시|yeol-han-si 50분이에요|o-sip-bu-ni-e-yo.",
             "trans": "现在是晚上11点50分。",
             "paraEnd": false,
             "start": 0,
@@ -15,23 +234,23 @@
           },
           {
             "ko": "비가 와요.",
-            "ruby": "비가|bi-ga 와요|wa-yo",
-            "trans": "下雨了。",
+            "ruby": "비가|bi-ga 와요|wa-yo.",
+            "trans": "下着雨。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "서연은 잡지사 에디터예요.",
-            "ruby": "서연은|seo-yeon-eun 잡지사|jap-ji-sa 에디터예요|e-di-teo-ye-yo",
-            "trans": "瑞妍是一家杂志社的编辑。",
+            "ruby": "서연은|seo-yeo-neun 잡지사|jap-ji-sa 에디터예요|e-di-teo-ye-yo.",
+            "trans": "瑞妍是一名杂志社编辑。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "오늘 일이 늦게 끝났어요.",
-            "ruby": "오늘|o-neul 일이|il-i 늦게|neut-ge 끝났어요|kkeut-nas-eo-yo",
+            "ruby": "오늘|o-neul 일이|i-ri 늦게|neut-ge 끝났어요|kkeun-na-sseo-yo.",
             "trans": "今天工作结束得很晚。",
             "paraEnd": false,
             "start": 0,
@@ -39,55 +258,55 @@
           },
           {
             "ko": "그런데 우산이 없어요.",
-            "ruby": "그런데|geu-reon-de 우산이|u-san-i 없어요|eob-seo-yo",
-            "trans": "但是她没有带伞。",
+            "ruby": "그런데|geu-reon-de 우산이|u-sa-ni 없어요|eop-seo-yo.",
+            "trans": "但是没有带伞。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "서연의 가방에는 할머니의 시계가 있어요.",
-            "ruby": "서연의|seo-yeon-ui 가방에는|ga-bang-e-neun 할머니의|hal-meo-ni-ui 시계가|si-gye-ga 있어요|iss-eo-yo",
-            "trans": "瑞妍的包里放着奶奶的怀表。",
+            "ruby": "서연의|seo-yeo-nui 가방에는|ga-bang-e-neun 할머니의|hal-meo-ni-ui 시계가|si-gye-ga 있어요|i-sseo-yo.",
+            "trans": "瑞妍的包里有一块奶奶的怀表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "오늘 낮에 시계 가게에 갔어요.",
-            "ruby": "오늘|o-neul 낮에|naj-e 시계|si-gye 가게에|ga-ge-e 갔어요|gas-eo-yo",
-            "trans": "今天白天她去了钟表店。",
+            "ruby": "오늘|o-neul 낮에|na-je 시계|si-gye 가게에|ga-ge-e 갔어요|ga-sseo-yo.",
+            "trans": "今天白天去了钟表店。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "가게 할아버지가 말했어요.",
-            "ruby": "가게|ga-ge 할아버지가|hal-a-beo-ji-ga 말했어요|mal-haess-eo-yo",
-            "trans": "店里的大爷说道：",
+            "ruby": "가게|ga-ge 할아버지가|hal-a-beo-ji-ga 말했어요|ma-rae-sseo-yo.",
+            "trans": "钟表店的老爷爷说：",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "“고장 난 곳이 없어요.",
-            "ruby": "“고장|“go-jang 난|nan 곳이|gos-i 없어요|eob-seo-yo",
-            "trans": "‘没有任何故障的地方。",
+            "ruby": "“고장|go-jang 난|nan 곳이|go-si 없어요|eop-seo-yo.",
+            "trans": "‘没有坏的地方。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "그런데 안 움직여요.",
-            "ruby": "그런데|geu-reon-de 안|an 움직여요|um-jig-yeo-yo",
-            "trans": "但是它就是走不动。",
+            "ruby": "그런데|geu-reon-de 안|an 움직여요|um-ji-gyeo-yo.",
+            "trans": "但是它就是不走。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "뒤도 안 열려요.”",
-            "ruby": "뒤도|dwi-do 안|an 열려요”|yeol-ryeo-yo”",
+            "ruby": "뒤도|dwi-do 안|an 열려요”|yeol-lyeo-yo.",
             "trans": "后盖也打不开。’",
             "paraEnd": true,
             "start": 0,
@@ -95,55 +314,55 @@
           },
           {
             "ko": "서연은 골목으로 뛰어가요.",
-            "ruby": "서연은|seo-yeon-eun 골목으로|gol-mok-eu-ro 뛰어가요|ttwi-eo-ga-yo",
-            "trans": "瑞妍跑进了小巷。",
+            "ruby": "서연은|seo-yeo-neun 골목으로|gol-mo-geu-ro 뛰어가요|ttwi-eo-ga-yo.",
+            "trans": "瑞妍跑向小巷。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "매일 지나가는 골목이에요.",
-            "ruby": "매일|mae-il 지나가는|ji-na-ga-neun 골목이에요|gol-mok-i-e-yo",
-            "trans": "这是她每天都会经过的小巷。",
+            "ruby": "매일|mae-il 지나가는|ji-na-ga-neun 골목이에요|gol-mo-gi-e-yo.",
+            "trans": "这是每天都会经过的小巷。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "그런데 골목 끝에 작은 책방이 있어요.",
-            "ruby": "그런데|geu-reon-de 골목|gol-mok 끝에|kkeut-e 작은|jag-eun 책방이|chaek-bang-i 있어요|iss-eo-yo",
-            "trans": "但是在小巷尽头有一家小书店。",
+            "ruby": "그런데|geu-reon-de 골목|gol-mok 끝에|kkeu-te 작은|ja-geun 책방이|chaek-bang-i 있어요|i-sseo-yo.",
+            "trans": "然而在小巷尽头有一家小书店。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "처음 보는 책방이에요.",
-            "ruby": "처음|cheo-eum 보는|bo-neun 책방이에요|chaek-bang-i-e-yo",
-            "trans": "这是她头一次见到的书店。",
+            "ruby": "처음|cheo-eum 보는|bo-neun 책방이에요|chaek-bang-i-e-yo.",
+            "trans": "是一家第一次见到的书店。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "이름은 〈물망서림〉이에요.",
-            "ruby": "이름은|i-reum-eun 〈물망서림〉이에요|<mul-mang-seo-rim>-i-e-yo",
-            "trans": "店名叫做《勿忘书林》。",
+            "ruby": "이름은|i-reu-meun 〈물망서림〉이에요|〈mul-mang-seo-rim〉i-e-yo.",
+            "trans": "名字叫〈勿忘书林〉。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "'서림'은 '책방'의 옛날 말이에요.",
-            "ruby": "'서림'은|'seo-rim'-eun '책방'의|'chaek-bang'-ui 옛날|yen-nal 말이에요|mal-i-e-yo",
-            "trans": "'书林'是'书店'的古称。",
+            "ruby": "'서림'은|'seo-rim'-eun '책방'의|'chaek-bang'-ui 옛날|yen-nal 말이에요|ma-ri-e-yo.",
+            "trans": "‘书林’是‘书店’的古称。",
             "paraEnd": true,
             "start": 0,
             "end": 0
           },
           {
             "ko": "딸랑.",
-            "ruby": "딸랑|ttal-rang",
+            "ruby": "딸랑|ttal-lang.",
             "trans": "叮铃。",
             "paraEnd": false,
             "start": 0,
@@ -151,7 +370,7 @@
           },
           {
             "ko": "서연이 문을 열어요.",
-            "ruby": "서연이|seo-yeon-i 문을|mun-eul 열어요|yeol-eo-yo",
+            "ruby": "서연이|seo-yeo-ni 문을|mu-neul 열어요|yeo-reo-yo.",
             "trans": "瑞妍推开了门。",
             "paraEnd": false,
             "start": 0,
@@ -159,7 +378,7 @@
           },
           {
             "ko": "“실례합니다.",
-            "ruby": "“실례합니다|“sil-rye-hab-ni-da",
+            "ruby": "“실례합니다|“sil-lye-ham-ni-da.",
             "trans": "“打扰一下。",
             "paraEnd": false,
             "start": 0,
@@ -167,31 +386,31 @@
           },
           {
             "ko": "잠깐 들어가도 돼요?”",
-            "ruby": "잠깐|jam-kkan 들어가도|deul-eo-ga-do 돼요?”|dwae-yo?”",
-            "trans": "我可以进去稍作避雨吗？”",
+            "ruby": "잠깐|jam-kkan 들어가도|deu-reo-ga-do 돼요?”|dwae-yo?”",
+            "trans": "可以稍微进来看一下吗？”",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "안경을 쓴 남자가 책을 읽고 있어요.",
-            "ruby": "안경을|an-gyeong-eul 쓴|sseun 남자가|nam-ja-ga 책을|chaek-eul 읽고|ilg-go 있어요|iss-eo-yo",
-            "trans": "一位戴着眼镜的男子正在看书。",
+            "ruby": "안경을|an-gyeong-eul 쓴|sseun 남자가|nam-ja-ga 책을|chae-geul 읽고|il-go 있어요|i-sseo-yo.",
+            "trans": "一个戴眼镜的男人正在看书。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "남자가 책을 덮고 웃어요.",
-            "ruby": "남자가|nam-ja-ga 책을|chaek-eul 덮고|deob-go 웃어요|us-eo-yo",
-            "trans": "男子合上书笑了笑。",
+            "ruby": "남자가|nam-ja-ga 책을|chae-geul 덮고|deop-go 웃어요|u-seo-yo.",
+            "trans": "男人合上书，笑了笑。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "“네, 들어오세요.",
-            "ruby": "“네,|“ne, 들어오세요|deul-eo-o-se-yo",
+            "ruby": "“네|“ne, 들어오세요|deu-reo-o-se-yo.",
             "trans": "“好的，请进。",
             "paraEnd": false,
             "start": 0,
@@ -199,55 +418,55 @@
           },
           {
             "ko": "이 시간에 손님은 오랜만이에요.”",
-            "ruby": "이|i 시간에|si-gan-e 손님은|son-nim-eun 오랜만이에요.”|o-raen-man-i-e-yo.”",
-            "trans": "好久没有这个时间来客人了。”",
+            "ruby": "이|i 시간에|si-ga-ne 손님은|son-ni-meun 오랜만이에요”|o-raen-ma-ni-e-yo.”",
+            "trans": "这个时间很少有客人来呢。”",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "남자의 이름은 도윤이에요.",
-            "ruby": "남자의|nam-ja-ui 이름은|i-reum-eun 도윤이에요|do-yun-i-e-yo",
-            "trans": "男子的名字叫道允。",
+            "ruby": "남자의|nam-ja-ui 이름은|i-reu-meun 도윤이에요|do-yu-ni-e-yo.",
+            "trans": "男人的名字叫道润。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "이 책방의 주인이에요.",
-            "ruby": "이|i 책방의|chaek-bang-ui 주인이에요|ju-in-i-e-yo",
-            "trans": "他是这家书店的主人。",
+            "ruby": "이|i 책방의|chaek-bang-ui 주인이에요|ju-i-ni-e-yo.",
+            "trans": "是这家书店的主人。",
             "paraEnd": true,
             "start": 0,
             "end": 0
           },
           {
             "ko": "도윤이 수건과 따뜻한 유자차를 줘요.",
-            "ruby": "도윤이|do-yun-i 수건과|su-geon-gwa 따뜻한|tta-tteus-han 유자차를|yu-ja-cha-reul 줘요|jwo-yo",
-            "trans": "道允递给她毛巾和热柚子茶。",
+            "ruby": "도윤이|do-yu-ni 수건과|su-geon-gwa 따뜻한|tta-tteut-han 유자차를|yu-ja-cha-reul 줘요|jwo-yo.",
+            "trans": "道润递过毛巾和温热的柚子茶。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "“고마워요.",
-            "ruby": "“고마워요|“go-ma-wo-yo",
-            "trans": "“谢谢你。",
+            "ruby": "“고마워요|“go-ma-wo-yo.",
+            "trans": "“谢谢您。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "늦게까지 문을 열어요?”",
-            "ruby": "늦게까지|neut-ge-kka-ji 문을|mun-eul 열어요?”|yeol-eo-yo?”",
-            "trans": "书店开到这么晚吗？”",
+            "ruby": "늦게까지|neut-ge-kka-ji 문을|mu-neul 열어요?”|yeo-reo-yo?”",
+            "trans": "您营业到很晚吗？”",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "“네.",
-            "ruby": "“네|“ne",
+            "ruby": "“네|“ne.",
             "trans": "“是的。",
             "paraEnd": false,
             "start": 0,
@@ -255,23 +474,23 @@
           },
           {
             "ko": "저는 밤에 잠을 잘 못 자요.”",
-            "ruby": "저는|jeo-neun 밤에|bam-e 잠을|jam-eul 잘|jal 못|mot 자요.”|ja-yo.”",
-            "trans": "我晚上不太能睡得着。”",
+            "ruby": "저는|jeo-neun 밤에|ba-me 잠을|ja-meul 잘|jal 못|mot 자요”|ja-yo.”",
+            "trans": "我晚上常常睡不着觉。”",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "도윤의 눈이 조금 피곤해 보여요.",
-            "ruby": "도윤의|do-yun-ui 눈이|nun-i 조금|jo-geum 피곤해|pi-gon-hae 보여요|bo-yeo-yo",
-            "trans": "道允的双眼看起来有些疲惫。",
+            "ruby": "도윤의|do-yu-nui 눈이|nu-ni 조금|jo-geum 피곤해|pi-gon-hae 보여요|bo-yeo-yo.",
+            "trans": "道润的眼睛看起来有些疲倦。",
             "paraEnd": true,
             "start": 0,
             "end": 0
           },
           {
             "ko": "서연이 가방을 열어요.",
-            "ruby": "서연이|seo-yeon-i 가방을|ga-bang-eul 열어요|yeol-eo-yo",
+            "ruby": "서연이|seo-yeo-ni 가방을|ga-bang-eul 열어요|yeo-reo-yo.",
             "trans": "瑞妍打开了包。",
             "paraEnd": false,
             "start": 0,
@@ -279,23 +498,23 @@
           },
           {
             "ko": "그때 시계가 바닥에 떨어져요.",
-            "ruby": "그때|geu-ttae 시계가|si-gye-ga 바닥에|ba-dak-e 떨어져요|tteol-eo-jyeo-yo",
-            "trans": "就在这时，怀表掉在了地上。",
+            "ruby": "그때|geu-ttae 시계가|si-gye-ga 바닥에|ba-da-ge 떨어져요|tteo-reo-jyeo-yo.",
+            "trans": "这时，表掉到了地上。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "도윤이 시계를 주워요.",
-            "ruby": "도윤이|do-yun-i 시계를|si-gye-reul 주워요|ju-wo-yo",
-            "trans": "道允捡起了怀表。",
+            "ruby": "도윤이|do-yu-ni 시계를|si-gye-reul 주워요|ju-wo-yo.",
+            "trans": "道润捡起了表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "시계는 11시 59분에 멈춰 있어요.",
-            "ruby": "시계는|si-gye-neun 11시|sip-il-si 59분에|o-sip-gu-bun-e 멈춰|meom-chwo 있어요|iss-eo-yo",
+            "ruby": "시계는|si-gye-neun 11시|yeol-han-si 59분에|o-si-gu-bu-ne 멈춰|meom-chwo 있어요|i-sseo-yo.",
             "trans": "表停在11点59分。",
             "paraEnd": false,
             "start": 0,
@@ -303,55 +522,55 @@
           },
           {
             "ko": "“할머니 시계예요.",
-            "ruby": "“할머니|“hal-meo-ni 시계예요|si-gye-ye-yo",
-            "trans": "“这是奶奶的怀表。",
+            "ruby": "“할머니|“hal-meo-ni 시계예요|si-gye-ye-yo.",
+            "trans": "“这是奶奶的表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "할머니는 석 달 전에 돌아가셨어요.",
-            "ruby": "할머니는|hal-meo-ni-neun 석|seok 달|dal 전에|jeon-e 돌아가셨어요|dor-a-ga-syeos-eo-yo",
-            "trans": "奶奶在三个月前过世了。",
+            "ruby": "할머니는|hal-meo-ni-neun 석|seok 달|dal 전에|jeo-ne 돌아가셨어요|do-ra-ga-syeo-sseo-yo.",
+            "trans": "奶奶三个月前过世了。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "이 시계는 한 번도 안 움직였어요.”",
-            "ruby": "이|i 시계는|si-gye-neun 한|han 번도|beon-do 안|an 움직였어요.”|um-jig-yeos-eo-yo.”",
-            "trans": "这块表一次也没有走动过。”",
+            "ruby": "이|i 시계는|si-gye-neun 한|han 번도|beon-do 안|an 움직였어요”|um-ji-gyeo-sseo-yo.”",
+            "trans": "这块表一次也没有走过。”",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "도윤이 시계를 돌려줘요.",
-            "ruby": "도윤이|do-yun-i 시계를|si-gye-reul 돌려줘요|dol-ryeo-jwo-yo",
-            "trans": "道允把怀表还给了她。",
+            "ruby": "도윤이|do-yu-ni 시계를|si-gye-reul 돌려줘요|dol-lyeo-jwo-yo.",
+            "trans": "道润把表递还给她。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "“11시 59분… 12시 1분 전이네요.”",
-            "ruby": "“11시|“sip-il-si 59분…|o-sip-gu-bun… 12시|sip-i-si 1분|il-bun 전이네요.”|jeon-i-ne-yo.”",
-            "trans": "“11点59分……距离12点还差1分钟呢。”",
+            "ruby": "“11시|“yeol-han-si 59분…|o-si-gu-bun… 12시|yeol-du-si 1분|il-bun 전이네요”|jeo-ni-ne-yo.”",
+            "trans": "“11点59分……差一分钟12点呢。”",
             "paraEnd": true,
             "start": 0,
             "end": 0
           },
           {
             "ko": "땡, 땡, 땡… 책방의 큰 시계가 울려요.",
-            "ruby": "땡,|ttaeng, 땡,|ttaeng, 땡…|ttaeng… 책방의|chaek-bang-ui 큰|keun 시계가|si-gye-ga 울려요|ul-ryeo-yo",
-            "trans": "当，当，当……书店的大钟响了起来。",
+            "ruby": "땡|ttaeng, 땡|ttaeng, 땡…|ttaeng… 책방의|chaek-bang-ui 큰|keun 시계가|si-gye-ga 울려요|ul-lyeo-yo.",
+            "trans": "当，当，当……书店的大钟敲响了。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "12시예요.",
-            "ruby": "12시예요|sip-i-si-ye-yo",
+            "ruby": "12시예요|yeol-du-si-e-yo.",
             "trans": "12点了。",
             "paraEnd": false,
             "start": 0,
@@ -359,15 +578,15 @@
           },
           {
             "ko": "그때 서연의 손에서 시계가 빛나요.",
-            "ruby": "그때|geu-ttae 서연의|seo-yeon-ui 손에서|son-e-seo 시계가|si-gye-ga 빛나요|bin-na-yo",
-            "trans": "就在这时，瑞妍手中的怀表发出了光芒。",
+            "ruby": "그때|geu-ttae 서연의|seo-yeo-nui 손에서|so-ne-seo 시계가|si-gye-ga 빛나요|bin-na-yo.",
+            "trans": "这时，瑞妍手中的表发出了光芒。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "똑딱, 똑딱.",
-            "ruby": "똑딱,|ttok-ttak, 똑딱|ttok-ttak",
+            "ruby": "똑딱|ttok-ttak, 똑딱|ttok-ttak.",
             "trans": "滴答，滴答。",
             "paraEnd": false,
             "start": 0,
@@ -375,330 +594,470 @@
           },
           {
             "ko": "“어?",
-            "ruby": "“어|“eo",
-            "trans": "“诶？",
+            "ruby": "“어?|“eo?",
+            "trans": "“咦？",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "시계가 움직여요!”",
-            "ruby": "시계가|si-gye-ga 움직여요!”|um-jig-yeo-yo!”",
-            "trans": "表开始动了！”",
+            "ruby": "시계가|si-gye-ga 움직여요!”|um-ji-gyeo-yo!”",
+            "trans": "表动了！”",
             "paraEnd": true,
             "start": 0,
             "end": 0
           },
           {
             "ko": "도윤이 시계를 만져요.",
-            "ruby": "도윤이|do-yun-i 시계를|si-gye-reul 만져요|man-jyeo-yo",
-            "trans": "道允伸手摸了摸那块表。",
+            "ruby": "도윤이|do-yu-ni 시계를|si-gye-reul 만져요|man-jyeo-yo.",
+            "trans": "道润摸了摸表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "도윤의 눈앞에 다른 곳이 보여요.",
-            "ruby": "도윤의|do-yun-ui 눈앞에|nun-ap-e 다른|da-reun 곳이|gos-i 보여요|bo-yeo-yo",
-            "trans": "道允眼前浮现出另一个地方。",
+            "ruby": "도윤의|do-yu-nui 눈앞에|nu-na-pe 다른|da-reun 곳이|go-si 보여요|bo-yeo-yo.",
+            "trans": "道润的眼前浮现出了另一个地方。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "비 오는 기차역이에요.",
-            "ruby": "비|bi 오는|o-neun 기차역이에요|gi-cha-yeok-i-e-yo",
-            "trans": "那是一个下着雨的火车站。",
+            "ruby": "비|bi 오는|o-neun 기차역이에요|gi-cha-yeo-gi-e-yo.",
+            "trans": "是一个下着雨的火车站。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "'경성역'이에요.",
-            "ruby": "'경성역'이에요|'gyeong-seong-yeok'-i-e-yo",
-            "trans": "是'京城驿'。",
+            "ruby": "'경성역'이에요|'gyeong-seong-yeok'-i-e-yo.",
+            "trans": "是‘京城站’。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "100년 전의 서울역이에요.",
-            "ruby": "100년|baek-nyeon 전의|jeon-ui 서울역이에요|seo-ul-yeok-i-e-yo",
-            "trans": "也就是100年前的首尔站。",
+            "ruby": "100년|baeng-nyeon 전의|jeo-nui 서울역이에요|seo-ul-yeo-gi-e-yo.",
+            "trans": "是100年前的首尔站。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "한 여자가 이 시계를 들고 있어요.",
-            "ruby": "한|han 여자가|yeo-ja-ga 이|i 시계를|si-gye-reul 들고|deul-go 있어요|iss-eo-yo",
-            "trans": "一位女子正拿着这块怀表。",
+            "ruby": "한|han 여자가|yeo-ja-ga 이|i 시계를|si-gye-reul 들고|deul-go 있어요|i-sseo-yo.",
+            "trans": "一个女人正拿着这块表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "누군가를 기다리고 있어요.",
-            "ruby": "누군가를|nu-gun-ga-reul 기다리고|gi-da-ri-go 있어요|iss-eo-yo",
-            "trans": "她似乎在等什么人。",
+            "ruby": "누군가를|nu-gun-ga-reul 기다리고|gi-da-ri-go 있어요|i-sseo-yo.",
+            "trans": "她正在等待着什么人。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "여자의 얼굴은 안 보여요.",
-            "ruby": "여자의|yeo-ja-ui 얼굴은|eol-gul-eun 안|an 보여요|bo-yeo-yo",
-            "trans": "看不清那名女子的脸。",
+            "ruby": "여자의|yeo-ja-ui 얼굴은|eol-gu-reun 안|an 보여요|bo-yeo-yo.",
+            "trans": "看不清女人的脸。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "그런데 도윤은 그 여자를 알아요.",
-            "ruby": "그런데|geu-reon-de 도윤은|do-yun-eun 그|geu 여자를|yeo-ja-reul 알아요|al-a-yo",
-            "trans": "但道允认识那个女子。",
+            "ruby": "그런데|geu-reon-de 도윤은|do-yu-neun 그|geu 여자를|yeo-ja-reul 알아요|a-ra-yo.",
+            "trans": "但是道润认识那个女人。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "꿈에서 자주 본 여자예요.",
-            "ruby": "꿈에서|kkum-e-seo 자주|ja-ju 본|bon 여자예요|yeo-ja-ye-yo",
-            "trans": "那是他在梦里经常梦见的女子。",
+            "ruby": "꿈에서|kku-me-seo 자주|ja-ju 본|bon 여자예요|yeo-ja-ye-yo.",
+            "trans": "那是常常在梦里见到的女人。",
             "paraEnd": true,
             "start": 0,
             "end": 0
           },
           {
             "ko": "도윤이 눈을 떠요.",
-            "ruby": "도윤이|do-yun-i 눈을|nun-eul 떠요|tteo-yo",
-            "trans": "道允睁开了眼睛。",
+            "ruby": "도윤이|do-yu-ni 눈을|nu-neul 떠요|tteo-yo.",
+            "trans": "道润睁开眼睛。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "얼굴이 하얘요.",
-            "ruby": "얼굴이|eol-gul-i 하얘요|ha-yae-yo",
-            "trans": "他的脸色一片苍白。",
+            "ruby": "얼굴이|eol-gu-ri 하얘요|ha-yae-yo.",
+            "trans": "脸色苍白。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "서연이 도윤을 봐요.",
-            "ruby": "서연이|seo-yeon-i 도윤을|do-yun-eul 봐요|bwa-yo",
-            "trans": "瑞妍看着道允。",
+            "ruby": "서연이|seo-yeo-ni 도윤을|do-yu-neul 봐요|bwa-yo.",
+            "trans": "瑞妍看着道润。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "처음 만난 사람이에요.",
-            "ruby": "처음|cheo-eum 만난|man-nan 사람이에요|sa-ram-i-e-yo",
-            "trans": "明明是第一次见面的人。",
+            "ruby": "처음|cheo-eum 만난|man-nan 사람이에요|sa-ra-mi-e-yo.",
+            "trans": "是第一次见到的人。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "그런데 처음이 아닌 것 같아요.",
-            "ruby": "그런데|geu-reon-de 처음이|cheo-eum-i 아닌|a-nin 것|geot 같아요|gat-a-yo",
-            "trans": "却感觉好像不是第一次见面。",
+            "ruby": "그런데|geu-reon-de 처음이|cheo-eu-mi 아닌|a-nin 것|geot 같아요|ga-ta-yo.",
+            "trans": "但又觉得好像不是第一次见。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "“저기요… 우리 전에 만난 적 있어요?”",
-            "ruby": "“저기요…|“jeo-gi-yo… 우리|u-ri 전에|jeon-e 만난|man-nan 적|jeok 있어요?”|iss-eo-yo?”",
-            "trans": "“那个……我们以前是不是在哪里见过？”",
+            "ruby": "“저기요…|“jeo-gi-yo… 우리|u-ri 전에|jeo-ne 만난|man-nan 적|jeok 있어요?”|i-sseo-yo?”",
+            "trans": "“那个……我们以前见过面吗？”",
             "paraEnd": true,
             "start": 0,
             "end": 0
           },
           {
             "ko": "도윤은 아무 말도 못 해요.",
-            "ruby": "도윤은|do-yun-eun 아무|a-mu 말도|mal-do 못|mot 해요|hae-yo",
-            "trans": "道允一句话也说不出来。",
+            "ruby": "도윤은|do-yu-neun 아무|a-mu 말도|mal-do 못|mot 해요|hae-yo.",
+            "trans": "道润什么话也说不出来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "그때 딸깍.",
-            "ruby": "그때|geu-ttae 딸깍|ttal-kkak",
-            "trans": "就在这时，啪嗒一声。",
+            "ruby": "그때|geu-ttae 딸깍|ttal-kkak.",
+            "trans": "这时，咔哒一声。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "시계 뒤가 열려요.",
-            "ruby": "시계|si-gye 뒤가|dwi-ga 열려요|yeol-ryeo-yo",
-            "trans": "怀表的后盖打开了。",
+            "ruby": "시계|si-gye 뒤가|dwi-ga 열려요|yeol-lyeo-yo.",
+            "trans": "表盖后面打开了。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "안에 작은 글자가 있어요.",
-            "ruby": "안에|an-e 작은|jag-eun 글자가|geul-ja-ga 있어요|iss-eo-yo",
-            "trans": "里面刻着一行小字。",
+            "ruby": "안에|a-ne 작은|ja-geun 글자가|geul-ja-ga 있어요|i-sseo-yo.",
+            "trans": "里面有一行小字。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "“자정에 다시 만나요.",
-            "ruby": "“자정에|“ja-jeong-e 다시|da-si 만나요|man-na-yo",
-            "trans": "“在子时重逢。",
+            "ruby": "“자정에|“ja-jeong-e 다시|da-si 만나요|man-na-yo.",
+            "trans": "“子时再会。",
             "paraEnd": false,
             "start": 0,
             "end": 0
           },
           {
             "ko": "1925.”",
-            "ruby": "1925.”|cheon-gu-baek-i-sip-o-nyeon.”",
+            "ruby": "1925”|cheon-gu-baek-i-si-bo-nyeon.”",
             "trans": "1925。”",
             "paraEnd": true,
             "start": 0,
             "end": 0
           }
         ],
+        "chunk": "우리 전에 만난 적 있어요?",
+        "audioUrl": ""
+      },
+      "intermediate": {
+        "chunkDesc": "当你感觉自己确信见过某人，向对方确认时使用的表达。‘-지 않아요?’是用来确认自己的想法是否正确的反问，加上‘어디서’（在哪里）则表示虽然想不起具体地点，但确信彼此曾经见过。",
         "vocabDict": {
-          "책방": {
-            "word": "책방",
-            "pron": "chaekbang",
+          "마감을": {
+            "word": "마감",
+            "pron": "magam",
             "pos": "名词",
-            "meaning": "书店",
-            "example": "책방에서 책을 샀어요.",
-            "exampleTrans": "在书店买了一本书。"
+            "meaning": "截止；截止期限；工作收尾",
+            "example": "마감을 지키기 위해 밤을 새웠어요.",
+            "exampleTrans": "为了赶上截止时间，我熬了夜。"
           },
-          "우산": {
-            "word": "우산",
-            "pron": "usan",
-            "pos": "名词",
-            "meaning": "雨伞",
-            "example": "비가 오니까 우산을 써요.",
-            "exampleTrans": "因为下雨所以撑伞。"
+          "쏟아지기": {
+            "word": "쏟아지다",
+            "pron": "ssodajida",
+            "pos": "动词",
+            "meaning": "倾泻；倾盆而下；涌出",
+            "example": "갑자기 밖에서 비가 쏟아지기 시작했어요.",
+            "exampleTrans": "外面突然开始下起倾盆大雨。"
           },
-          "시계": {
-            "word": "시계",
-            "pron": "sigye",
-            "pos": "名词",
-            "meaning": "表/钟表/怀表",
-            "example": "이 시계는 멋있어요.",
-            "exampleTrans": "这块表很酷。"
+          "고개를 저으며": {
+            "word": "고개를 젓다",
+            "pron": "gogaereul jeotda",
+            "pos": "词组/动词",
+            "meaning": "摇头（表示否定、无奈或遗憾）",
+            "example": "의사는 어렵다는 듯 고개를 저었어요.",
+            "exampleTrans": "医生像觉得很难办似地摇了摇头。"
           },
-          "골목": {
-            "word": "골목",
-            "pron": "golmok",
-            "pos": "名词",
-            "meaning": "胡同/小巷",
-            "example": "골목에 예쁜 카페가 있어요.",
-            "exampleTrans": "小巷里有一家漂亮的咖啡馆。"
+          "불을 밝히고": {
+            "word": "불을 밝히다",
+            "pron": "bureul balkida",
+            "pos": "词组/动词",
+            "meaning": "点亮灯火；彻夜亮灯",
+            "example": "어두운 방에 촛불을 밝혔어요.",
+            "exampleTrans": "在黑暗的房间里点亮了蜡烛。"
           },
-          "자정": {
-            "word": "자정",
-            "pron": "jajeong",
+          "물망서림": {
+            "word": "물망서림",
+            "pron": "mulmangseorim",
+            "pos": "专有名词",
+            "meaning": "勿忘书林（小说中的书店名，寓意‘不要忘记’）",
+            "example": "골목 끝에 물망서림이라는 작은 책방이 있어요.",
+            "exampleTrans": "巷子尽头有一家叫‘勿忘书林’的小书店。"
+          },
+          "그칠": {
+            "word": "그치다",
+            "pron": "geuchida",
+            "pos": "动词",
+            "meaning": "（雨、雪等）停；停止",
+            "example": "비가 그칠 때까지 여기서 기다립시다.",
+            "exampleTrans": "在雨停之前，我们在这里等吧。"
+          },
+          "건넸다": {
+            "word": "건네다",
+            "pron": "geonneda",
+            "pos": "动词",
+            "meaning": "递；交给；搭话",
+            "example": "그는 나에게 따뜻한 차 한 잔을 건넸다.",
+            "exampleTrans": "他递给我一杯热茶。"
+          },
+          "유품이에요": {
+            "word": "유품",
+            "pron": "yupum",
             "pos": "名词",
-            "meaning": "午夜/子夜/12点",
-            "example": "자정에 종이 울려요.",
-            "exampleTrans": "午夜时分钟声响起。"
+            "meaning": "遗物",
+            "example": "이 반지는 어머니의 소중한 유품입니다.",
+            "exampleTrans": "这枚戒指是母亲珍贵的遗物。"
+          },
+          "펼쳐졌다": {
+            "word": "펼쳐지다",
+            "pron": "pyeolcheojida",
+            "pos": "动词",
+            "meaning": "展开；展现；呈现",
+            "example": "눈앞에 아름다운 바다 풍경이 펼쳐졌어요.",
+            "exampleTrans": "眼前展开了一幅美丽的大海风景。"
+          },
+          "하얗게 질려": {
+            "word": "하얗게 질리다",
+            "pron": "hayake jillida",
+            "pos": "词组/动词",
+            "meaning": "脸色煞白；吓得面无人色",
+            "example": "그는 무서운 이야기를 듣고 얼굴이 하얗게 질렸다.",
+            "exampleTrans": "听了可怕的故事后，他的脸吓得煞白。"
+          },
+          "두근거렸다": {
+            "word": "두근거리다",
+            "pron": "dugeungeorida",
+            "pos": "动词",
+            "meaning": "（心脏）扑通扑通跳；忐忑不安",
+            "example": "시험 결과를 기다리는 동안 가슴이 두근거렸다.",
+            "exampleTrans": "在等待考试结果期间，心里扑通扑通直跳。"
           }
         },
         "expressions": [
           {
-            "ko": "-아/어도 돼요?",
-            "pron": "-a/eo-do dwae-yo?",
-            "meaning": "用于动词词干后，表示征求对方许可或同意，意为‘可以……吗？’",
+            "ko": "-는데 (시작했는데, 서연에게는)",
+            "pron": "neunde",
+            "meaning": "用于提供后句的背景、提示前提情况，或表示轻微的转折（‘……的是，但是……’）。",
             "examples": [
               {
-                "ko": "여기 앉아도 돼요?",
-                "trans": "我可以坐在这么？"
+                "ko": "퇴근하려고 하는데 갑자기 회의가 생겼어요.",
+                "trans": "正准备下班呢，突然开起会来了。"
               },
               {
-                "ko": "창문을 열어도 돼요?",
-                "trans": "我可以打开窗户吗？"
+                "ko": "날씨가 맑았는데 갑자기 비가 와요.",
+                "trans": "天气本来很晴朗，却突然下起了雨。"
               }
             ]
           },
           {
-            "ko": "-(ㄴ/은) 적이 있다/없다",
-            "pron": "-(n/eun) jeok-i iss-ta/eob-ta",
-            "meaning": "用于动词词干后，表示过去是否有过某种经历，意为‘曾经做过/没做过……’",
+            "ko": "-다가 (열다가 서연은)",
+            "pron": "daga",
+            "meaning": "表示某动作进行过程中中断并转入另一个动作，或在前一动作进行的过程中发生了突发事件（‘在……的过程中’）。",
             "examples": [
               {
-                "ko": "한국에 간 적이 있어요.",
-                "trans": "我曾经去过韩国。"
+                "ko": "계단을 내려가다가 발을 헛디뎠어요.",
+                "trans": "在下楼梯的过程中踩空了脚。"
               },
               {
-                "ko": "이 영화를 본 적이 없어요.",
-                "trans": "我没有看过这部电影。"
+                "ko": "텔레비전을 보다가 깜빡 잠이 들었다.",
+                "trans": "看电视看看到一半不知不觉睡着了。"
+              }
+            ]
+          },
+          {
+            "ko": "-자 (울리자 서연의 손 위에서)",
+            "pron": "ja",
+            "meaning": "连接词尾，表示前一个动作或状态刚一发生或结束，紧接着立即发生后一件事（‘一……就……’）。",
+            "examples": [
+              {
+                "ko": "불이 켜지자 모두가 환호성을 질렀다.",
+                "trans": "灯刚一亮，大家都欢呼了起来。"
+              },
+              {
+                "ko": "문을 열자 시원한 바람이 불어왔다.",
+                "trans": "一打开门，凉爽的微风就吹了进来。"
+              }
+            ]
+          },
+          {
+            "ko": "-(으)ㄴ 채 (쥔 채 누군가를)",
+            "pron": "(eu)n chae",
+            "meaning": "表示保持某种动作完成后的状态，继续进行后面的动作（‘保持着……的状态’）。",
+            "examples": [
+              {
+                "ko": "안경을 쓴 채로 세수를 해 버렸어요.",
+                "trans": "戴着眼镜就去洗了脸。"
+              },
+              {
+                "ko": "신발을 신은 채 방 안으로 들어오면 안 돼요.",
+                "trans": "不能穿着鞋子走进房间里。"
+              }
+            ]
+          },
+          {
+            "ko": "-던 (지나다니던 골목인데)",
+            "pron": "deon",
+            "meaning": "冠形词形词尾，表示过去经常做、持续过或尚未完成的事实（‘曾经……的’）。",
+            "examples": [
+              {
+                "ko": "여기는 제가 어릴 때 자주 놀던 놀이터예요.",
+                "trans": "这里是我小时候经常玩的游乐场。"
+              },
+              {
+                "ko": "마시던 커피를 두고 나갔다.",
+                "trans": "把喝到一半的咖啡丢下就出去了。"
+              }
+            ]
+          },
+          {
+            "ko": "-는 것 같다 (본 것 같았다)",
+            "pron": "neun geot gatda",
+            "meaning": "推测或委婉表达，表示‘好像……’、‘似乎……’。过去时通常用‘-(으)ㄴ 것 같다’，描述状态回忆时也可结合‘-던 것 같다’。",
+            "examples": [
+              {
+                "ko": "그 사람을 어디선가 본 것 같아요.",
+                "trans": "我好像在哪里见过那个人。"
+              },
+              {
+                "ko": "오늘 비가 올 것 같으니 우산을 챙기세요.",
+                "trans": "今天看起来好像要下雨，带上伞吧。"
+              }
+            ]
+          },
+          {
+            "ko": "-다고 소개하다 (한도윤이라고 소개했다)",
+            "pron": "dago sogaehada",
+            "meaning": "间接引语表达，表示‘自我介绍称……’或‘介绍说……’。名词后接‘-(이)라고 소개하다’。",
+            "examples": [
+              {
+                "ko": "그는 자신을 새 팀장이라고 소개했다.",
+                "trans": "他自我介绍说是新来的组长。"
+              },
+              {
+                "ko": "친구에게 한국에서 온 유학생이라고 소개했어요.",
+                "trans": "向朋友介绍说自己是从韩国来的留学生。"
+              }
+            ]
+          },
+          {
+            "ko": "-(으)ㄹ 거라면 (깨어 있을 거라면)",
+            "pron": "(eu)l georamyeon",
+            "meaning": "条件假设表达，表示‘既然打算……的话’或‘反正是……的状态的话’，引出后续更好的选择。",
+            "examples": [
+              {
+                "ko": "공부할 거라면 지금부터 집중해서 하세요.",
+                "trans": "既然要学的话，就从现在开始专心学吧。"
+              },
+              {
+                "ko": "포기할 거라면 시작도 하지 마세요.",
+                "trans": "既然打算放弃的话，那一开始就别做。"
               }
             ]
           }
         ],
         "roleplay": {
-          "situation": "下大雨的夜晚，你冒雨跑进一家深夜小书店，想问店主能否在里面暂时躲避雨水。",
-          "ko": "실례합니다. 잠깐 들어가도 돼요?",
-          "pron": "sil-rye-hab-ni-da. jam-kkan deul-eo-ga-do dwae-yo?"
+          "situation": "在深夜的陌生书店里，看到书店老板脸色突变的样子，你感觉眼前的场景似曾相识，于是向他确认是否曾见过面。",
+          "ko": "저기… 우리 전에 어디서 만난 적 있지 않아요?",
+          "pron": "jeogi… uri jeone eodiseo mannan jeok itji anhayo?"
         },
         "quiz": [
           {
-            "question": "瑞妍是在哪里发现那家初次见到的书店的？",
+            "question": "文中出现的小巷书店名字‘물망서림(勿忘书林)’包含什么含义？",
             "options": [
-              "小巷尽头",
-              "火车站",
-              "杂志社门口",
-              "钟表店旁边"
+              "‘不要忘记’",
+              "‘深夜的阅读’",
+              "‘时间的秘密’",
+              "‘老钟表的记忆’"
             ],
             "answer": 0,
-            "explanation": "文中提到 '그런데 골목 끝에 작은 책방이 있어요.'（但是在小巷尽头有一家小书店）。"
+            "explanation": "文中第10句明确提到：'잊지 말라'는 뜻의 옛날식 이름이었다（这是一个意为‘不要忘记’的复古名字）。"
           },
           {
-            "question": "书店主人道允给瑞妍拿了毛巾和什么茶？",
+            "question": "下列哪句话正确使用了表示‘保持某种状态做另一件事’的‘-(으)ㄴ 채’？",
             "options": [
-              "绿茶",
-              "柚子茶",
-              "红茶",
-              "咖啡"
+              "비가 오채 우산을 썼다.",
+              "불을 켠 채로 잠이 들었다.",
+              "문을 연 채 울렸어요.",
+              "가방을 열채 떨어뜨렸다."
             ],
             "answer": 1,
-            "explanation": "文中提到 '도윤이 수건과 따뜻한 유자차를 줘요.'（道允递给她毛巾和热柚子茶）。"
+            "explanation": "‘-(으)ㄴ 채(로)’接在动词词干后表示保持动作完成后的状态，‘불을 켠 채로 잠이 들었다’（开着灯睡着了）使用正确。"
           },
           {
-            "question": "文中说明的 '책방'（书店）的古称单词是什么？",
+            "question": "瑞妍包里的怀表停在了几点几分？",
             "options": [
-              "잡지사",
-              "경성역",
-              "서림",
-              "자정"
+              "11点50分",
+              "12点整",
+              "11点59分",
+              "1点25分"
             ],
             "answer": 2,
-            "explanation": "文中明确说明 ''서림'은 '책방'의 옛날 말이에요.'（'서림(书林)'是'책방(书店)'的古称）。"
+            "explanation": "根据第27句‘바늘은 11시 59분에 멈춰 있었다’，怀表停在11点59分。"
           },
           {
-            "question": "在韩语中，要向对方请求许可或同意时，应该使用以下哪种表达？",
+            "question": "当你要向对方确认自己的记忆‘我们之前是不是在哪里见过？’时，最恰当的韩语表达是：",
             "options": [
-              "-아/어도 돼요?",
-              "-고 있어요",
-              "-(ㄴ/은) 적이 있어요",
-              "-지 마세요"
+              "우리 전에 어디서 만난 적 없어요?",
+              "우리 전에 어디서 만난 적 있지 않아요?",
+              "우리 전에 만날 수 있을까요?",
+              "우리 전에 어디서 만났으면 좋겠어요?"
             ],
-            "answer": 0,
-            "explanation": "'-아/어도 돼요?' 用来表达请求许可或征求同意（可以……吗？）。"
+            "answer": 1,
+            "explanation": "‘-지 않아요?’带有向对方确认‘难道不是……吗？’的语气，‘우리 전에 어디서 만난 적 있지 않아요?’意为‘我们之前是不是在哪里见过？’。"
           }
         ],
-        "audioUrl": ""
-      },
-      "intermediate": {
         "sentences": [
           {
             "ko": "마감을 끝내고 회사를 나왔을 때는 이미 밤 11시 50분이었다.",
             "ruby": "",
-            "trans": "当完成截稿离开公司时，已经是晚上11点50分了。",
+            "trans": "赶完截止日期离开公司时，已经是晚上11点50分了。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -706,7 +1065,7 @@
           {
             "ko": "갑자기 비가 쏟아지기 시작했는데, 서연에게는 우산이 없었다.",
             "ruby": "",
-            "trans": "突然下起了大雨，而瑞妍却没有带伞。",
+            "trans": "突然下起了暴雨，但瑞妍没有带伞。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -714,7 +1073,7 @@
           {
             "ko": "서연은 가방을 꼭 끌어안았다.",
             "ruby": "",
-            "trans": "瑞妍紧紧地把包抱在怀里。",
+            "trans": "瑞妍紧紧抱住包包。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -722,7 +1081,7 @@
           {
             "ko": "그 안에는 할머니의 회중시계가 들어 있었다.",
             "ruby": "",
-            "trans": "里面装有奶奶留下的怀表。",
+            "trans": "里面装着奶奶留下的怀表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -730,7 +1089,7 @@
           {
             "ko": "낮에 오래된 시계방에 갔을 때, 주인 할아버지는 고개를 저으며 말했다.",
             "ruby": "",
-            "trans": "白天去那家老钟表店时，店主老爷子摇着头说：",
+            "trans": "白天去老钟表店时，老板老爷爷摇了摇头说道：",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -738,7 +1097,7 @@
           {
             "ko": "“고장 난 곳은 없는데 이상하게 안 움직여요.",
             "ruby": "",
-            "trans": "“并没有损坏的地方，可奇怪的是它就是不走。",
+            "trans": "“并没有坏掉的地方，但奇怪的是它就是不走。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -754,7 +1113,7 @@
           {
             "ko": "서연은 비를 피하려고 골목 안으로 뛰어 들어갔다.",
             "ruby": "",
-            "trans": "为了避雨，瑞妍跑进了巷子里。",
+            "trans": "为了避雨，瑞妍跑进了小巷子里。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -762,7 +1121,7 @@
           {
             "ko": "매일 지나다니던 골목인데, 끝에 처음 보는 책방 하나가 불을 밝히고 있었다.",
             "ruby": "",
-            "trans": "明明是每天经过的巷子，尽头却有一家从未见过的书店亮着灯。",
+            "trans": "这是她每天经过的巷子，可尽头却有一家初次见到的书店亮着灯。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -778,7 +1137,7 @@
           {
             "ko": "'잊지 말라'는 뜻의 옛날식 이름이었다.",
             "ruby": "",
-            "trans": "那是一个取意为'切勿忘记'的复古名字。",
+            "trans": "这是一个意为‘不要忘记’的复古名字。",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -786,7 +1145,7 @@
           {
             "ko": "딸랑, 문을 열자 작은 종이 울렸다.",
             "ruby": "",
-            "trans": "叮当，推开门时挂着的风铃发出了清脆的声音。",
+            "trans": "叮当，推开门时，小铜铃响了。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -794,7 +1153,7 @@
           {
             "ko": "“저… 비가 그칠 때까지만 잠깐 들어가 있어도 될까요?”",
             "ruby": "",
-            "trans": "“那个……请问我可以进来避避雨，直到雨停吗？”",
+            "trans": "“那个……我可以稍微在里面呆到雨停吗？”",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -802,7 +1161,7 @@
           {
             "ko": "책을 읽고 있던 남자가 책을 덮고 고개를 들었다.",
             "ruby": "",
-            "trans": "正在看书的男子合上书本，抬起了头。",
+            "trans": "正在看书的男人合上书，抬起了头。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -810,7 +1169,7 @@
           {
             "ko": "베이지색 가디건에 은테 안경을 쓴 남자였다.",
             "ruby": "",
-            "trans": "那是一个穿着米色针织衫、戴着银框眼镜的男子。",
+            "trans": "那是一个穿着米色开衫、戴着银框眼镜的男人。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -826,7 +1185,7 @@
           {
             "ko": "이 시간에 손님이 오신 건 오랜만이네요.”",
             "ruby": "",
-            "trans": "这个时间有客人光顾，还真是好久没遇到了呢。”",
+            "trans": "这个时间有客人来，真是好久没有过了呢。”",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -834,7 +1193,7 @@
           {
             "ko": "그는 자신을 책방 주인 한도윤이라고 소개했다.",
             "ruby": "",
-            "trans": "他自我介绍说是书店的主人韩道允。",
+            "trans": "他自我介绍说是书店老板韩道允。",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -842,7 +1201,7 @@
           {
             "ko": "도윤은 수건과 따뜻한 유자차를 건넸다.",
             "ruby": "",
-            "trans": "道允递上了毛巾和一杯热气腾腾的柚子茶。",
+            "trans": "道允递过来毛巾和一杯热柚子茶。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -858,7 +1217,7 @@
           {
             "ko": "늦게까지 문을 여시나 봐요.”",
             "ruby": "",
-            "trans": "看来您营业到很晚呢。”",
+            "trans": "看来您开店营业到很晚呢。”",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -866,7 +1225,7 @@
           {
             "ko": "“밤에 잠이 잘 안 와서요.",
             "ruby": "",
-            "trans": "“因为我晚上不太容易入睡。",
+            "trans": "“因为晚上不太睡得着。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -874,7 +1233,7 @@
           {
             "ko": "어차피 깨어 있을 거라면 책방을 여는 게 낫더라고요.”",
             "ruby": "",
-            "trans": "反正清醒着，倒不如开着书店更好一些。”",
+            "trans": "反正醒着也是醒着，不如开着书店更好一些。”",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -882,7 +1241,7 @@
           {
             "ko": "그렇게 말하는 그의 눈은 조금 지쳐 보였다.",
             "ruby": "",
-            "trans": "这样说话的他，眼神看起来有些疲惫。",
+            "trans": "这么说着的时候，他的眼神看起来略显疲惫。",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -890,7 +1249,7 @@
           {
             "ko": "수건을 꺼내려고 가방을 열다가 서연은 무언가를 바닥에 떨어뜨렸다.",
             "ruby": "",
-            "trans": "瑞妍为了拿毛巾打开包时，不小心把什么东西掉在了地上。",
+            "trans": "为了拿毛巾而打开包时，瑞妍把什么东西掉在了地上。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -906,7 +1265,7 @@
           {
             "ko": "낡은 회중시계였다.",
             "ruby": "",
-            "trans": "那是一块陈旧的怀表。",
+            "trans": "是一块陈旧的怀表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -914,7 +1273,7 @@
           {
             "ko": "바늘은 11시 59분에 멈춰 있었다.",
             "ruby": "",
-            "trans": "指针对在11点59分处停住了。",
+            "trans": "指针停在11点59分。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -922,7 +1281,7 @@
           {
             "ko": "“할머니 유품이에요.",
             "ruby": "",
-            "trans": "“这是我奶奶的遗物。",
+            "trans": "“这是奶奶的遗物。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -930,7 +1289,7 @@
           {
             "ko": "석 달 전에 돌아가셨는데, 제가 기억하는 동안 이 시계는 한 번도 움직인 적이 없어요.”",
             "ruby": "",
-            "trans": "三个月前她去世了，但在我的记忆里，这块表一次也没有走过。”",
+            "trans": "三个月前她去世了，但在我的记忆中，这块表一次也没有走动过。”",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -938,7 +1297,7 @@
           {
             "ko": "도윤은 시계를 돌려주며 말했다.",
             "ruby": "",
-            "trans": "道允把怀表还给她，说道：",
+            "trans": "道允把表还给她并说道：",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -946,7 +1305,7 @@
           {
             "ko": "“11시 59분이라… 자정 1분 전이네요.”",
             "ruby": "",
-            "trans": "“11点59分啊……正是午夜的1分钟前呢。”",
+            "trans": "“11点59分啊……正是午夜前1分钟呢。”",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -954,7 +1313,7 @@
           {
             "ko": "바로 그때, 벽에 걸린 큰 시계가 자정을 알리기 시작했다.",
             "ruby": "",
-            "trans": "就在那时，挂在墙上的挂钟开始报知午夜的到来。",
+            "trans": "就在那时，挂在墙上的大钟开始报知午夜的到来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -962,7 +1321,7 @@
           {
             "ko": "땡, 땡… 열두 번째 종소리가 울리자 서연의 손 위에서 회중시계가 희미하게 빛나기 시작했다.",
             "ruby": "",
-            "trans": "当当……当第十二声钟响响起时，瑞妍手中的怀表散发出微弱的光芒。",
+            "trans": "当，当……当第十二声钟声响起时，瑞妍手中的怀表开始泛起微弱的光芒。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -970,7 +1329,7 @@
           {
             "ko": "그리고 멈춰 있던 초침이 째깍째깍 움직였다.",
             "ruby": "",
-            "trans": "紧接着，原本停滞的秒针发出了滴答滴答的走动声。",
+            "trans": "接着，原本停滞的秒针滴答滴答地走了起来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -978,7 +1337,7 @@
           {
             "ko": "“말도 안 돼… 시계가 움직여요!”",
             "ruby": "",
-            "trans": "“这不可思议……怀表居然在走！”",
+            "trans": "“太不可思议了……表居然动了！”",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -986,7 +1345,7 @@
           {
             "ko": "도윤이 조심스럽게 시계를 만지자, 그의 눈앞에 다른 풍경이 펼쳐졌다.",
             "ruby": "",
-            "trans": "当道允小心翼翼地触碰怀表时，他的眼前展现出了另一幅景象。",
+            "trans": "道允小心翼翼地触摸那块表，他的眼前随即展现出另一番景象。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -994,7 +1353,7 @@
           {
             "ko": "비에 젖은 오래된 기차역.",
             "ruby": "",
-            "trans": "那是被雨水湿透的古老火车站。",
+            "trans": "被雨淋湿的老火车站。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1002,7 +1361,7 @@
           {
             "ko": "간판에는 '경성역'이라고 쓰여 있었다.",
             "ruby": "",
-            "trans": "站牌上写着'京城驿'。",
+            "trans": "招牌上写着‘京城站’。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1018,7 +1377,7 @@
           {
             "ko": "그곳에서 한 여자가 이 시계를 꼭 쥔 채 누군가를 기다리고 있었다.",
             "ruby": "",
-            "trans": "在那个地方，一名女子紧握着这块怀表，正等待着某个人。",
+            "trans": "在那里，一名女子紧紧攥着这块表，正在等待着某个人。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1026,7 +1385,7 @@
           {
             "ko": "얼굴은 보이지 않았지만 도윤은 그 여자를 알았다.",
             "ruby": "",
-            "trans": "虽然看不清脸，但道允却认识那个女子。",
+            "trans": "虽然看不清面容，但道允认识那个女人。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1034,7 +1393,7 @@
           {
             "ko": "잠들지 못하는 밤마다 꿈속에서 보던 바로 그 여자였다.",
             "ruby": "",
-            "trans": "那正是他无数个辗转反侧的夜晚，在梦里频频见到的那个女子。",
+            "trans": "那是他无数个辗转反侧的夜晚里，在梦中见到的那个女人。",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1042,7 +1401,7 @@
           {
             "ko": "환영에서 깨어난 도윤의 얼굴은 하얗게 질려 있었다.",
             "ruby": "",
-            "trans": "从幻象中回过神来的道允，脸色一片苍白。",
+            "trans": "从幻象中回过神来的道允，脸色变得煞白。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1050,7 +1409,7 @@
           {
             "ko": "그런 도윤을 보는 순간, 서연은 가슴이 이상하게 두근거렸다.",
             "ruby": "",
-            "trans": "在看到道允的那一瞬间，瑞妍的心脏奇怪地剧烈跳动起来。",
+            "trans": "看到那样的道允，瑞妍的心莫名地剧烈跳动起来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1058,7 +1417,7 @@
           {
             "ko": "이 장면을 어디선가 본 것 같았다.",
             "ruby": "",
-            "trans": "这一幕仿佛在哪里曾经亲眼见过一样。",
+            "trans": "这一幕仿佛在哪里见过一样。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1066,7 +1425,7 @@
           {
             "ko": "“저기… 우리 전에 어디서 만난 적 있지 않아요?”",
             "ruby": "",
-            "trans": "“那个……我们以前是不是在哪里见过？”",
+            "trans": "“那个……我们之前是不是在哪里见过？”",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1074,7 +1433,7 @@
           {
             "ko": "도윤은 아무 대답도 하지 못했다.",
             "ruby": "",
-            "trans": "道允一句话也回答不上来。",
+            "trans": "道允什么话也说不出来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1082,7 +1441,7 @@
           {
             "ko": "그때 딸깍 소리와 함께, 절대 열리지 않던 뒤 뚜껑이 저절로 열렸다.",
             "ruby": "",
-            "trans": "就在这时，伴随着咔哒一声，怎么也打不开的怀表后盖竟自动打开了。",
+            "trans": "就在这时，随着‘咔嗒’一声，绝对打不开的后盖自己弹开了。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1090,7 +1449,7 @@
           {
             "ko": "그 안에는 오래된 글씨가 새겨져 있었다.",
             "ruby": "",
-            "trans": "里面刻着一行古老的字迹：",
+            "trans": "里面刻着古老的字迹。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1098,7 +1457,7 @@
           {
             "ko": "“자정에 다시 만나요.",
             "ruby": "",
-            "trans": "“午夜重逢。",
+            "trans": "“午夜再相见吧。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1112,147 +1471,272 @@
             "end": 0
           }
         ],
+        "chunk": "우리 전에 어디서 만난 적 있지 않아요?",
+        "audioUrl": ""
+      },
+      "advanced": {
+        "chunkDesc": "用于对初次见面的人产生强烈的似曾相识感（既视感），小心翼翼地询问过去的缘分时使用的表达方式。‘-지 않나요?’比‘-지 않아요?’更加柔和且委婉礼貌。‘우리,’后面的逗号表现了说话者的迟疑与犹豫。",
         "vocabDict": {
-          "회중시계": {
-            "word": "회중시계",
-            "pron": "hoejungsigye",
-            "pos": "名词",
-            "meaning": "怀表",
-            "example": "할아버지는 오래된 회중시계를 보셨다.",
-            "exampleTrans": "爷爷看了看那块古老的怀表。"
+          "사정없이": {
+            "word": "사정없다",
+            "pron": "sajeong-eopsi",
+            "pos": "副词",
+            "meaning": "毫不留情地、残酷地、无情地",
+            "example": "비가 사정없이 쏟아져서 옷이 다 젖었다.",
+            "exampleTrans": "大雨无情地下着，衣服全都湿透了。"
           },
-          "골목": {
-            "word": "골목",
-            "pron": "golmok",
-            "pos": "名词",
-            "meaning": "小巷，胡同",
-            "example": "비 오는 날 좁은 골목을 걸었다.",
-            "exampleTrans": "下雨天走在了狭窄的巷子里。"
+          "여미다": {
+            "word": "여미다",
+            "pron": "yeomida",
+            "pos": "动词",
+            "meaning": "系好、拉紧、拢好（衣襟等）",
+            "example": "찬 바람이 불자 코트 깃을 단단히 여몄다.",
+            "exampleTrans": "冷风吹来，便紧紧拢好了大衣衣领。"
           },
-          "간판": {
-            "word": "간판",
-            "pron": "ganpan",
-            "pos": "名词",
-            "meaning": "招牌",
-            "example": "새로 생긴 가게의 간판이 눈에 띈다.",
-            "exampleTrans": "新开店铺的招牌非常显眼。"
+          "꿈쩍을 안 하고": {
+            "word": "꿈쩍도 안 하다",
+            "pron": "kkumjjeog-eul an hago",
+            "pos": "短语",
+            "meaning": "纹丝不动、毫无动静",
+            "example": "아무리 밀어도 무거운 문은 꿈쩍을 안 했다.",
+            "exampleTrans": "怎么推那扇沉重的门都纹丝不动。"
           },
-          "유품": {
-            "word": "유품",
-            "pron": "yupum",
-            "pos": "名词",
-            "meaning": "遗物",
-            "example": "이 반지에는 할머니의 유품이 담겨 있다.",
-            "exampleTrans": "这枚戒指是奶奶留下的遗物。"
+          "아른거렸다": {
+            "word": "아른거리다",
+            "pron": "areungeoryeotda",
+            "pos": "动词",
+            "meaning": "闪烁、若隐若现、浮现",
+            "example": "멀리서 작은 등불 하나가 어둠 속에 아른거렸다.",
+            "exampleTrans": "远处的黑暗中隐隐闪烁着一盏微弱的灯火。"
           },
-          "초침": {
-            "word": "초침",
-            "pron": "chochim",
+          "물망": {
+            "word": "물망",
+            "pron": "mulmang",
             "pos": "名词",
-            "meaning": "秒针",
-            "example": "고요한 방 안에 초침 소리만 들렸다.",
-            "exampleTrans": "安静的房间里只听得到秒针的声音。"
+            "meaning": "勿忘、切勿忘却（汉字词‘勿忘’）",
+            "example": "물망초의 꽃말은 ‘나를 잊지 마세요’이다.",
+            "exampleTrans": "勿忘草的花语是‘请不要忘记我’。"
           },
-          "환영": {
-            "word": "환영",
-            "pron": "hwanyeong",
-            "pos": "名词",
-            "meaning": "幻影，幻象",
-            "example": "그는 갑자기 눈앞에 펼쳐진 환영에 놀랐다.",
-            "exampleTrans": "他被突然展现在眼前的幻象吓了一跳。"
+          "옅게 웃었다": {
+            "word": "옅게 웃다",
+            "pron": "yeotge useotda",
+            "pos": "短语",
+            "meaning": "淡淡地笑了、浅浅一笑",
+            "example": "그녀는 고개를 끄덕이며 옅게 웃었다.",
+            "exampleTrans": "她点了点头，淡淡地笑了笑。"
+          },
+          "그늘처럼 내려앉아 있었다": {
+            "word": "그늘처럼 내려앉다",
+            "pron": "geuneulcheoreom naeryeoanja isseotda",
+            "pos": "短语",
+            "meaning": "如阴影般笼罩、像阴霾般低沉笼罩",
+            "example": "밤샘 작업 탓에 피로가 그늘처럼 내려앉아 있었다.",
+            "exampleTrans": "由于通宵工作，疲惫如阴影般笼罩在脸上。"
+          },
+          "붙박여": {
+            "word": "붙박이다",
+            "pron": "butbang-yeo",
+            "pos": "动词",
+            "meaning": "定格、钉住、固定不动",
+            "example": "놀란 그는 그 자리에 돌처럼 붙박여 서 있었다.",
+            "exampleTrans": "吃惊的他像石头一样定格在原地。"
+          },
+          "끝나기가 무섭게": {
+            "word": "-기가 무섭게",
+            "pron": "kkeutnagiga museopge",
+            "pos": "短语",
+            "meaning": "一结束就立刻、刚说完就马上",
+            "example": "수업이 끝나기가 무섭게 학생들이 교실을 나갔다.",
+            "exampleTrans": "一下课学生们就立刻走出了教室。"
+          },
+          "숨을 삼켰다": {
+            "word": "숨을 삼키다",
+            "pron": "sum-eul samkyeotda",
+            "pos": "动词短语",
+            "meaning": "倒吸一口凉气、屏住呼吸",
+            "example": "긴장된 순간에 모두가 숨을 삼켰다.",
+            "exampleTrans": "在紧张的瞬间，大家都倒吸了一口凉气。"
+          },
+          "일렁이며": {
+            "word": "일렁이다",
+            "pron": "illeong-imyeo",
+            "pos": "动词",
+            "meaning": "晃荡、晃动、起伏",
+            "example": "호수 표면이 바람에 부드럽게 일렁였다.",
+            "exampleTrans": "湖面随风柔和地泛起波纹晃荡着。"
+          },
+          "밀물처럼 차올랐다": {
+            "word": "밀물처럼 차오르다",
+            "pron": "milmulcheoreom chaollatda",
+            "pos": "短语",
+            "meaning": "如潮水般涌上心头、如潮水般漫溢",
+            "example": "옛 기억이 밀물처럼 차올라 가슴이 먹먹해졌다.",
+            "exampleTrans": "旧日回忆如潮水般涌上心头，心情百感交集。"
           }
         },
         "expressions": [
           {
-            "ko": "-나 보다",
-            "pron": "-na boda",
-            "meaning": "接在动词、形容词或体词谓词形后，表示根据眼前的状况或推测进行判断，相当于汉语的“看来……”“似乎……”“好像……”。",
+            "ko": "-건만 (출퇴근길에 수없이 지나다닌 골목이건만)",
+            "pron": "-geonman",
+            "meaning": "表示转折。承认前句的事实，但后句却出现了与预期相反或不同的结果。多用于书面语或抒情叙述，比‘-지만’更具感慨、遗憾或强调色彩。",
             "examples": [
               {
-                "ko": "밖에 비가 많이 오나 봐요.",
-                "trans": "看来外面雨下得很大。"
+                "ko": "수없이 연습했건만 무대 위에 서니 또 긴장되었다.",
+                "trans": "练习了无数次，可站在舞台上还是又紧张了起来。"
               },
               {
-                "ko": "사장님이 늦게까지 문을 여시나 봐요.",
-                "trans": "看来老板营业到很晚呢。"
+                "ko": "계절은 다시 봄이건만 내 마음은 여전히 겨울이다.",
+                "trans": "虽说时节又迎来了春天，但我的心依旧处于寒冬。"
               }
             ]
           },
           {
-            "ko": "-(으)ㄴ 채(로)",
-            "pron": "-(eu)n chae(ro)",
-            "meaning": "表示前一个动作或状态完成后，保持着该状态继续进行后文的动作。相当于汉语的“保持着……”“带着……”。",
+            "ko": "-(으)ㄹ 리가 없다 (이런 곳이 있었을 리가 없는데)",
+            "pron": "-(eu)l riga eopda",
+            "meaning": "表示强烈的推测与否定，意为‘绝不可能……’、‘没有理由/道理会……’。结合过去时‘-았/었을 리가 없다’表示‘过去绝不可能发生过某事’。",
             "examples": [
               {
-                "ko": "그는 안경을 쓴 채 잠이 들었다.",
-                "trans": "他戴着眼镜睡着了。"
+                "ko": "항상 약속을 지키는 사람이 약속을 잊었을 리가 없어요.",
+                "trans": "一向遵守约定的人绝不可能忘记了约定。"
               },
               {
-                "ko": "여자는 시계를 꼭 쥔 채 누군가를 기다렸다.",
-                "trans": "女子紧紧握着怀表等待着某人。"
+                "ko": "그가 그런 무례한 말을 했을 리가 없습니다.",
+                "trans": "他绝不可能说过那样无礼的话。"
+              }
+            ]
+          },
+          {
+            "ko": "-다 말고 (트렌치코트 깃을 여미다 말고)",
+            "pron": "-da malgo",
+            "meaning": "表示某种动作正在进行途中突然中断，转而去做另一件事情。相当于‘刚要……就停下转而……’。",
+            "examples": [
+              {
+                "ko": "밥을 먹다 말고 급한 전화를 받으러 나갔다.",
+                "trans": "饭吃到一半突然停下来，跑出去接紧急电话了。"
+              },
+              {
+                "ko": "책을 읽다 말고 멍하니 창밖을 바라보았다.",
+                "trans": "书读到一半停了下来，怔怔地望着窗外。"
+              }
+            ]
+          },
+          {
+            "ko": "-기가 무섭게 (그 말이 끝나기가 무섭게)",
+            "pron": "-giga museopge",
+            "meaning": "表示前一个动作刚一完成，紧接着下一个动作或情况立刻发生，强调前后衔接极其紧凑快速。相当于‘一……就立刻……’。",
+            "examples": [
+              {
+                "ko": "불이 꺼지기가 무섭게 아이들이 환호성을 질렀다.",
+                "trans": "灯刚一熄灭，孩子们就立刻发出了欢呼声。"
+              },
+              {
+                "ko": "음식이 나오기가 무섭게 순식간에 접시가 비워졌다.",
+                "trans": "菜刚一端上来，盘子眨眼间就空了。"
+              }
+            ]
+          },
+          {
+            "ko": "-는 듯한 (마치 손님을 맞는 시간이 따로 정해져 있다는 듯한)",
+            "pron": "-neun deutan",
+            "meaning": "冠形词形结尾，表示‘仿佛……似的’、‘好像……一样的’，用于修饰后接名词，表达依据某种迹象做出的推测或比喻。",
+            "examples": [
+              {
+                "ko": "모든 것을 이미 알고 있다는 듯한 미소를 지었다.",
+                "trans": "他露出了仿佛早已知晓一切似的微笑。"
+              },
+              {
+                "ko": "비밀을 털어놓는 듯한 낮은 목소리로 속삭였다.",
+                "trans": "用仿佛吐露秘密般的低沉嗓音窃窃私语。"
+              }
+            ]
+          },
+          {
+            "ko": "의성어·의태어 (딸랑, 째깍, 딸깍)",
+            "pron": "uiseong-eo · uitae-eo (ttallang, jjaekkak, ttalkkak)",
+            "meaning": "拟声拟态词：‘딸랑’形容小铃铛清脆响动的声音（叮当）；‘째깍’形容时钟秒针走动的声音（咔哒、嘀嗒）；‘딸깍’形容小机关、开关或金属扣轻微扣合或弹开的清脆声（咔哒）。",
+            "examples": [
+              {
+                "ko": "카페 문이 열리며 종이 딸랑 울렸다.",
+                "trans": "咖啡厅的门被推开，铃铛叮当响了一声。"
+              },
+              {
+                "ko": "열쇠를 돌리자 자물쇠가 딸깍 소리를 내며 풀렸다.",
+                "trans": "转动钥匙，锁便发出咔哒一声打开了。"
+              }
+            ]
+          },
+          {
+            "ko": "관용 표현 (숨을 삼키다, 제 눈을 의심하다, 꿈쩍도 않다)",
+            "pron": "gwanyong pyohyeon (sum-eul samkida, je nun-eul uisimhada, kkumjjeokdo anta)",
+            "meaning": "常用惯用语：‘숨을 삼키다’（倒吸凉气/屏住呼吸，形容极度紧张或惊讶）；‘제 눈을 의심하다’（怀疑自己的双眼，形容景象难以置信）；‘꿈쩍도 않다’（纹丝不动，形容毫不起伏或丝毫没有变化、不为所动）。",
+            "examples": [
+              {
+                "ko": "믿기 힘든 광경에 나는 제 눈을 의심할 수밖에 없었다.",
+                "trans": "面对难以置信的景象，我不得不怀疑起自己的眼睛。"
+              },
+              {
+                "ko": "그는 주변의 비판에도 꿈쩍도 않고 자기 길을 갔다.",
+                "trans": "面对周围的批评，他也毫不动摇地走着自己的路。"
               }
             ]
           }
         ],
         "roleplay": {
-          "situation": "假设你是瑞妍，在雨夜走进了一家神秘的旧书店。你向店主表达感谢并询问他为什么开店开得这么晚。",
-          "ko": "감사합니다. 늦게까지 문을 여시나 봐요.",
-          "pron": "Gamsahabnida. Neutgekkaji muneul yeosina bwayo."
+          "situation": "在深夜偶遇的神秘古旧书店里，当沉睡百年的怀表突然奇迹般地重新走动时，你凝视着面前初次见面的书店主人，心中涌起一种无法解释的熟悉感与前世宿命般的既视感，于是小心翼翼地向他询问道：",
+          "ko": "이상하죠. 처음 뵙는 분인데… 우리, 전에 어디서 만난 적 있지 않나요?",
+          "pron": "Isanghajyo. Cheo-eum boemneun bun-inde… Uri, jeone eodiseo mannan jeok itji annayo?"
         },
         "quiz": [
           {
-            "question": "서연이 가지고 있던 회중시계의 바늘은 몇 시에 멈춰 있었나요?",
+            "question": "文中词汇‘사정없이’最贴切的中文含义是什么？",
             "options": [
-              "11시 59분",
-              "12시 00분",
-              "11시 50분",
-              "10시 00분"
+              "毫不留情地、残酷地",
+              "莫名其妙地",
+              "急急忙忙地",
+              "悄无声息地"
             ],
             "answer": 0,
-            "explanation": "文中第28句提到：'바늘은 11시 59분에 멈춰 있었다.'（指针对在11点59分处停住了。）"
+            "explanation": "‘사정없이’由‘사정(私情/情面)’与‘없다’结合衍生而来，表示不留任何情面、无情地、猛烈地。"
           },
           {
-            "question": "도윤이 회중시계를 만졌을 때 환영 속에서 본 장소는 어디였나요?",
+            "question": "下列哪句话中最适合填入语法‘-건만’？",
             "options": [
-              "경성역",
-              "물망서림",
-              "시계방",
-              "서울대학교"
+              "수없이 가 본 길이( ), 오늘따라 길을 잃고 말았다.",
+              "비가 오( ), 우산을 챙기지 않았다.",
+              "시간이 충분하( ), 천천히 걸어가자.",
+              "음식이 맛있( ), 배부르게 다 먹었다."
             ],
             "answer": 0,
-            "explanation": "文中第39句提到：'간판에는 '경성역'이라고 쓰여 있었다.'（站牌上写着'京城驿'。）"
+            "explanation": "‘-건만’表示转折与感慨，承认前项事实但后项出现违背常理或预期的结果。‘虽然走过无数次，今天却偏偏迷路了’最符合语境。"
           },
           {
-            "question": "'어차피 깨어 있을 거라면 책방을 여는 게 낫더라고요.'에서 '어차피'의 简体中文含义是什么？",
+            "question": "文中句子‘이런 곳이 있었을 리가 없는데’表达了说话者怎样的心情？",
             "options": [
-              "反正 / 无论如何",
-              "突然 / 忽然",
-              "绝对 / 切莫",
-              "偶尔 / 有时"
+              "认为这里以前绝对不可能存在书店，感到非常困惑与难以置信",
+              "确信这里以前一定存在过书店",
+              "希望这里尽快开一家书店",
+              "推测书店是最近刚刚搬过来的"
             ],
             "answer": 0,
-            "explanation": "'어차피'表示无论如何结果都相同，意为“反正、反正也是”。"
+            "explanation": "‘-(으)ㄹ 리가 없다’表示强烈的否定推测，即‘绝不可能存在这种地方’。"
           },
           {
-            "question": "'그곳에서 한 여자가 이 시계를 꼭 쥔 채 누군가를 기다리고 있었다'에서 '쥔 채'에 사용된 문법 '-(으)ㄴ 채'의 语法功能是什么？",
+            "question": "惯用语‘숨을 삼키다’在文中的语境下指的是什么动作或心理状态？",
             "options": [
-              "表示某种状态或动作结束后保持该状态",
-              "表示因果关系或理由",
-              "表示意图或目的",
-              "表示某种假设条件"
+              "大声呼喊",
+              "因极度惊讶或紧张而屏住呼吸、倒吸一口气",
+              "感到口渴急着喝水",
+              "因伤心而低声哭泣"
             ],
-            "answer": 0,
-            "explanation": "'-(으)ㄴ 채'用于表示某种状态形成后一直保持该状态不变。"
+            "answer": 1,
+            "explanation": "‘숨을 삼키다’直译为‘咽下呼吸’，常用于比喻因突如其来的震惊、紧张或神圣氛围而瞬间屏息、倒吸凉气的状态。"
           }
         ],
-        "audioUrl": ""
-      },
-      "advanced": {
         "sentences": [
           {
             "ko": "마감 원고를 넘기고 편집부를 나섰을 때, 시계는 이미 밤 11시 50분을 가리키고 있었다.",
             "ruby": "",
-            "trans": "交完截稿稿件走出编辑部时，时钟已经指向了晚上11点50分。",
+            "trans": "交完截稿原稿走出编辑部时，时钟已经指向了夜里11点50分。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1260,7 +1744,7 @@
           {
             "ko": "예보에도 없던 비가 성수동의 붉은 벽돌 골목을 사정없이 두드렸다.",
             "ruby": "",
-            "trans": "预报中没有的雨无情地敲打着圣水洞的红砖小巷。",
+            "trans": "预报中未曾提及的大雨无情地敲打着圣水洞的红砖小巷。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1268,7 +1752,7 @@
           {
             "ko": "우산을 챙기지 못한 서연은 트렌치코트 깃을 여미다 말고 가방부터 끌어안았다.",
             "ruby": "",
-            "trans": "没带伞的瑞妍停下正整理着的风衣领口，先紧紧抱住了包包。",
+            "trans": "没带伞的瑞妍刚系上风衣衣领，便转而紧紧抱住了包。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1276,7 +1760,7 @@
           {
             "ko": "그 안에는 할머니의 회중시계가 들어 있었다.",
             "ruby": "",
-            "trans": "里面装有奶奶的怀表。",
+            "trans": "那里面装着奶奶的怀表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1284,7 +1768,7 @@
           {
             "ko": "낮에 찾아간 40년 된 시계방의 노인은 돋보기를 내려놓으며 고개를 저었었다.",
             "ruby": "",
-            "trans": "白天拜访的开业40年的钟表店老者放下老花镜摇了摇头。",
+            "trans": "白天去过的那家有着40年历史的钟表店老人，放下放大镜摇了摇头。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1292,7 +1776,7 @@
           {
             "ko": "“고장 난 데는 하나도 없어요.",
             "ruby": "",
-            "trans": "‘没有一处故障。",
+            "trans": "‘没有一处坏的地方。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1300,7 +1784,7 @@
           {
             "ko": "그런데 도무지 가질 않네.",
             "ruby": "",
-            "trans": "可它偏偏就是怎么都不走。",
+            "trans": "可就是怎么也不走。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1308,7 +1792,7 @@
           {
             "ko": "뒤 뚜껑도 용접이라도 한 것처럼 꿈쩍을 안 하고.”",
             "ruby": "",
-            "trans": "后盖也像被焊接了一样一动不动。’",
+            "trans": "后盖也像焊死了一样纹丝不动。’",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1316,7 +1800,7 @@
           {
             "ko": "출퇴근길에 수없이 지나다닌 골목이건만, 그날따라 막다른 끝에 낯선 불빛이 아른거렸다.",
             "ruby": "",
-            "trans": "虽然是上下班走过无数次的巷子，但那天尽头却隐约晃动着陌生的灯光。",
+            "trans": "明明是上下班路上走过无数次的小巷，唯独那天，尽头处隐约闪烁着陌生的微光。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1324,7 +1808,7 @@
           {
             "ko": "빛바랜 나무 간판에는 〈勿忘書林〉, 물망서림이라는 글자가 희미하게 남아 있었다.",
             "ruby": "",
-            "trans": "褪色的木制招牌上，依稀留着〈勿忘書林〉“勿忘书林”的字样。",
+            "trans": "褪色的木质招牌上，‘勿忘书林’几个字依稀可见。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1332,7 +1816,7 @@
           {
             "ko": "잊지 말라는 뜻을 담은, 요즘은 보기 드문 옛 서점 이름이었다.",
             "ruby": "",
-            "trans": "这是蕴含着“勿忘”之意、如今罕见的老书店的名字。",
+            "trans": "蕴含着‘切勿忘却’之意，是如今难得一见的古旧书店名字。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1340,7 +1824,7 @@
           {
             "ko": "이런 곳이 있었을 리가 없는데, 이상하게도 낯설지가 않았다.",
             "ruby": "",
-            "trans": "不可能存在这种地方，但奇怪的是并不觉得陌生。",
+            "trans": "按理说不可能有这种地方，但奇怪的是并不觉得陌生。",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1348,7 +1832,7 @@
           {
             "ko": "딸랑, 문에 달린 종이 맑게 울렸다.",
             "ruby": "",
-            "trans": "叮当，门上的风铃清脆地响了起来。",
+            "trans": "叮当，门上的铃铛清脆地响了起来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1356,7 +1840,7 @@
           {
             "ko": "“늦은 시간에 죄송합니다.",
             "ruby": "",
-            "trans": "‘这么晚了真抱歉。",
+            "trans": "‘这么晚打扰真是不好意思。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1364,7 +1848,7 @@
           {
             "ko": "비가 그칠 때까지만 잠시 들어가도 될까요?”",
             "ruby": "",
-            "trans": "能在雨停之前稍微进去避一下雨吗？’",
+            "trans": "可以稍微避一下雨，等雨停了再走吗？’",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1372,7 +1856,7 @@
           {
             "ko": "계산대 너머에서 책을 읽던 남자가 고개를 들었다.",
             "ruby": "",
-            "trans": "在柜台另一侧看书的男子抬起了头。",
+            "trans": "柜台后正在看书的男人抬起头来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1380,7 +1864,7 @@
           {
             "ko": "베이지색 니트 가디건에 은테 안경을 쓴 남자였다.",
             "ruby": "",
-            "trans": "那是一个穿着米色针织开衫、戴着银框眼镜的男子。",
+            "trans": "那是一个穿着米色针织开衫、戴着银框眼镜的男人。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1388,7 +1872,7 @@
           {
             "ko": "그는 읽던 페이지에 손가락을 끼운 채 책을 덮으며 옅게 웃었다.",
             "ruby": "",
-            "trans": "他把手指夹在刚读到的页面上，合上书微微一笑。",
+            "trans": "他把手指夹在刚读的那一页合上书，淡淡地笑了笑。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1396,7 +1880,7 @@
           {
             "ko": "“그럼요, 들어오세요.",
             "ruby": "",
-            "trans": "‘当然可以，请进。",
+            "trans": "‘当然可以，请进吧。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1404,7 +1888,7 @@
           {
             "ko": "이 시간에 손님이 오신 건 꽤 오랜만이네요.”",
             "ruby": "",
-            "trans": "这个时间有客人来，还真是挺久违了。’",
+            "trans": "这个时间有客人来，还真是挺少见的呢。’",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1412,7 +1896,7 @@
           {
             "ko": "마치 손님을 맞는 시간이 따로 정해져 있다는 듯한 말투였다.",
             "ruby": "",
-            "trans": "他的语气仿佛有专门迎接客人的固定时间似的。",
+            "trans": "他的语气仿佛接待客人有专门固定的时间似的。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1420,7 +1904,7 @@
           {
             "ko": "그는 자신을 이 책방의 주인, 한도윤이라고 소개했다.",
             "ruby": "",
-            "trans": "他自我介绍说是这家书店的主人，韩道允。",
+            "trans": "他自我介绍说是这家书店的主人，叫韩道润。",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1428,7 +1912,7 @@
           {
             "ko": "도윤은 마른 수건과 함께 김이 피어오르는 유자차를 내밀었다.",
             "ruby": "",
-            "trans": "道允递过来一条干毛巾和一杯冒着热气的柚子茶。",
+            "trans": "道润递过来一条干毛巾和一杯热气腾腾的柚子茶。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1436,7 +1920,7 @@
           {
             "ko": "찻잔을 감싸 쥐자 얼어붙은 손끝으로 온기가 번졌다.",
             "ruby": "",
-            "trans": "紧紧捧着茶杯，暖意便漫延到了冰冻的指尖。",
+            "trans": "双手捧起茶杯，暖意瞬间蔓延到冻僵的指尖。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1444,7 +1928,7 @@
           {
             "ko": "“이렇게 늦게까지 문을 여시나 봐요.”",
             "ruby": "",
-            "trans": "‘您似乎开门营业到这么晚呢。’",
+            "trans": "‘您看来开门营业到很晚呢。’",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1452,7 +1936,7 @@
           {
             "ko": "“잠이 좀처럼 오질 않아서요.",
             "ruby": "",
-            "trans": "‘因为总是难以入睡。",
+            "trans": "‘因为辗转难眠。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1460,7 +1944,7 @@
           {
             "ko": "어차피 깨어 있을 거라면, 책이라도 곁에 두는 편이 낫더라고요.”",
             "ruby": "",
-            "trans": "反正清醒着，倒不如把书放在身边更好一些。’",
+            "trans": "反正也是醒着，把书放在身边感觉更好一些。’",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1468,7 +1952,7 @@
           {
             "ko": "담담한 대답과 달리, 안경 너머의 눈가에는 오래 쌓인 피로가 그늘처럼 내려앉아 있었다.",
             "ruby": "",
-            "trans": "与淡然的回答不同，他眼镜后面的眼角处，像阴影般笼罩着长年累积的疲倦。",
+            "trans": "与淡然的回答不同，镜片后面的眼角边，长久积攒的疲惫如阴影般笼罩着。",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1476,7 +1960,7 @@
           {
             "ko": "수건을 꺼내려 가방을 뒤적이던 찰나, 무언가가 미끄러져 나와 마룻바닥에 둔탁하게 부딪쳤다.",
             "ruby": "",
-            "trans": "正当她翻找包包准备拿毛巾的刹那，某个东西滑落出来，沉闷地撞击在木地板上。",
+            "trans": "正要在包里翻找毛巾的一瞬间，有什么东西滑落出来，沉闷地砸在地板上。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1484,7 +1968,7 @@
           {
             "ko": "도윤이 허리를 숙여 그것을 주워 들었다.",
             "ruby": "",
-            "trans": "道允弯下腰捡起了那个东西。",
+            "trans": "道润弯腰将它捡了起来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1492,7 +1976,7 @@
           {
             "ko": "손때 묻은 황동 회중시계였다.",
             "ruby": "",
-            "trans": "那是一块沾满岁月痕迹的黄铜怀表。",
+            "trans": "是一只留下岁月包浆的黄铜怀表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1500,7 +1984,7 @@
           {
             "ko": "녹슨 바늘은 11시 59분에 붙박여 있었다.",
             "ruby": "",
-            "trans": "生锈的指针固定停留在11点59分。",
+            "trans": "生锈的指针定格在11点59分。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1516,7 +2000,7 @@
           {
             "ko": "석 달 전에 돌아가셨는데, 평생 품에 지니고 다니셨대요.",
             "ruby": "",
-            "trans": "三个月前去世了，据说她一生都随身带着。",
+            "trans": "三个月前过世了，听说她一辈子都随身带在怀里。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1524,7 +2008,7 @@
           {
             "ko": "그런데 제가 기억하는 한, 이 시계는 단 한 번도 움직인 적이 없어요.”",
             "ruby": "",
-            "trans": "但在我记忆中，这块表一次也没有走动过。’",
+            "trans": "但在我的记忆中，这只表一次也没有走动过。’",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1532,7 +2016,7 @@
           {
             "ko": "시계를 돌려주던 도윤의 시선이 바늘 위에 잠시 머물렀다.",
             "ruby": "",
-            "trans": "把表还回去的道允，眼神在指针上停留了片刻。",
+            "trans": "将表递还给她的道润，视线在指针上停留了片刻。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1540,7 +2024,7 @@
           {
             "ko": "“11시 59분이라… 자정을 꼭 1분 앞둔 시각이네요.”",
             "ruby": "",
-            "trans": "‘11点59分啊……正是距离午夜刚好还剩1分钟的时间呢。’",
+            "trans": "‘11点59分啊……正是距午夜刚好差1分钟的时刻呢。’",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1548,7 +2032,7 @@
           {
             "ko": "그 말이 끝나기가 무섭게, 책방 안쪽의 괘종시계가 묵직하게 울리기 시작했다.",
             "ruby": "",
-            "trans": "那话音刚落，书店深处的座钟就开始沉重地鸣响起来。",
+            "trans": "话音刚落，书店深处的摆钟便沉重地响了起来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1556,7 +2040,7 @@
           {
             "ko": "땡— 땡— 열두 번째 울림이 공기 속으로 스며드는 순간, 서연은 숨을 삼켰다.",
             "ruby": "",
-            "trans": "当当——第十二声响彻空气中的瞬间，瑞妍屏住了呼吸。",
+            "trans": "当——当——第十二声回响渗入空气中的瞬间，瑞妍屏住了呼吸。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1564,7 +2048,7 @@
           {
             "ko": "손바닥 위 회중시계의 유리 덮개 아래로 은은한 빛이 번지더니, 긴 잠에 빠져 있던 초침이 째깍, 다시 숨을 쉬기 시작한 것이다.",
             "ruby": "",
-            "trans": "手掌上怀表玻璃盖下方泛起隐约的光芒，沉睡已久的秒针喀嗒一声，重新恢复了呼吸。",
+            "trans": "手掌上怀表的玻璃盖下泛起淡淡的光芒，陷入沉睡的长久秒针咔哒一声，竟重新开始呼吸了。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1572,7 +2056,7 @@
           {
             "ko": "“말도 안 돼… 시계가, 움직여요.”",
             "ruby": "",
-            "trans": "‘不敢相信……表，走动了。’",
+            "trans": "‘太不可思议了……表，走动了。’",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1580,7 +2064,7 @@
           {
             "ko": "서연이 제 눈을 의심하는 사이, 도윤의 손끝이 시계에 닿았다.",
             "ruby": "",
-            "trans": "就在瑞妍难以置信之际，道允的指尖碰到了怀表。",
+            "trans": "在瑞妍怀疑自己眼睛的间隙，道润的指尖触碰到了怀表。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1588,7 +2072,7 @@
           {
             "ko": "순간 그의 시야가 물결처럼 일렁이며 무너져 내렸다.",
             "ruby": "",
-            "trans": "瞬间，他的视野像水波一样荡漾并坍塌崩塌。",
+            "trans": "刹那间，他的视野如波浪般晃荡着坍塌瓦解。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1596,7 +2080,7 @@
           {
             "ko": "자욱한 증기와 기적 소리, 빗물에 잠긴 플랫폼.",
             "ruby": "",
-            "trans": "浓重的蒸汽与汽笛声，被雨水淹没的月台。",
+            "trans": "弥漫的蒸汽与汽笛声，被雨水淹没的站台。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1604,7 +2088,7 @@
           {
             "ko": "돔 지붕 아래 걸린 간판에는 '京城驛(경성역)'이라는 글자가 선명했다.",
             "ruby": "",
-            "trans": "圆顶屋檐下挂着的招牌上，‘京城驛’的字样清晰可见。",
+            "trans": "圆顶屋檐下悬挂的招牌上，‘京城驿’几个字清晰可见。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1612,7 +2096,7 @@
           {
             "ko": "지금의 서울역이 백 년 전에 불리던 이름이었다.",
             "ruby": "",
-            "trans": "那是如今的首尔站在一百年前的名字。",
+            "trans": "那是如今的首尔站在百年前的名字。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1620,7 +2104,7 @@
           {
             "ko": "그곳에, 이 시계를 두 손으로 꼭 쥔 한 여인이 끝내 오지 않는 누군가를 기다리며 서 있었다.",
             "ruby": "",
-            "trans": "在那里，一位双手紧握着这块怀表的女人正站在雨中，等待着终究没有到来的人。",
+            "trans": "在那里，有一位双手紧握着这只怀表的女子，正伫立着等待那位终究没有到来的归人。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1636,7 +2120,7 @@
           {
             "ko": "그러나 도윤은 그녀를 알고 있었다.",
             "ruby": "",
-            "trans": "然而道允却认识她。",
+            "trans": "但道润认得她。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1644,7 +2128,7 @@
           {
             "ko": "잠 못 드는 밤마다 꿈속에서 등을 돌린 채 서 있던, 바로 그 여인이었다.",
             "ruby": "",
-            "trans": "就在每一个辗转反侧的夜晚，在梦中背对着他站立的正是那个女人。",
+            "trans": "正是每个辗转难眠的夜晚，在梦里背对着他伫立着的那位女子。",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1652,7 +2136,7 @@
           {
             "ko": "환영에서 빠져나온 도윤의 얼굴은 하얗게 질려 있었다.",
             "ruby": "",
-            "trans": "从幻象中脱离出来的道允面色惨白。",
+            "trans": "从幻象中挣脱出来的道润，脸色苍白得毫无血色。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1660,7 +2144,7 @@
           {
             "ko": "그런 그를 마주한 순간, 서연의 가슴 깊은 곳에서 이름 붙일 수 없는 그리움이 밀물처럼 차올랐다.",
             "ruby": "",
-            "trans": "面对着这样的他，瑞妍的内心深处涌起了一股无法命名、如潮水般的思念。",
+            "trans": "在与他四目相对的瞬间，瑞妍的心底深处涌起一股无法名状的思念，如潮水般漫溢开来。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1668,7 +2152,7 @@
           {
             "ko": "빗소리, 오래된 종이 냄새, 안경 너머의 저 눈빛까지.",
             "ruby": "",
-            "trans": "雨声、旧纸张的气味，乃至眼镜后面的那双眼神。",
+            "trans": "雨声、陈旧的纸张气味、连同眼镜后那道目光。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1676,7 +2160,7 @@
           {
             "ko": "언젠가 꼭 한 번 겪었던 장면 같았다.",
             "ruby": "",
-            "trans": "就像是曾经在什么地方经历过的场景。",
+            "trans": "仿佛是曾经必定经历过一次的场景。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1684,7 +2168,7 @@
           {
             "ko": "“이상하죠.",
             "ruby": "",
-            "trans": "‘真奇怪。",
+            "trans": "‘很奇怪吧。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1692,7 +2176,7 @@
           {
             "ko": "처음 뵙는 분인데… 우리, 전에 어디서 만난 적 있지 않나요?”",
             "ruby": "",
-            "trans": "虽说是第一次见面……但我们以前是不是在哪里见过？’",
+            "trans": "明明是初次见面……我们，以前是不是在哪里见过面？’",
             "paraEnd": true,
             "start": 0,
             "end": 0
@@ -1700,7 +2184,7 @@
           {
             "ko": "도윤은 끝내 대답하지 못했다.",
             "ruby": "",
-            "trans": "道允终究没能回答。",
+            "trans": "道润终究未能回答。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1708,7 +2192,7 @@
           {
             "ko": "대신 딸깍, 하는 작은 소리와 함께 꿈쩍도 않던 뒤 뚜껑이 저절로 열렸다.",
             "ruby": "",
-            "trans": "取而代之的是，伴随着咔哒的一声细响，原本一动不动的后盖竟自动弹开了。",
+            "trans": "取而代之的是，伴随着‘咔哒’一声轻响，纹丝不动的后盖竟自行弹开了。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1716,7 +2200,7 @@
           {
             "ko": "닳아 희미해진 안쪽 면에는 단정한 필체가 새겨져 있었다.",
             "ruby": "",
-            "trans": "在摩挲褪色的内侧面上，刻着端正的字迹。",
+            "trans": "磨损得有些模糊的内侧表面，刻着端正娟秀的字迹。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1724,7 +2208,7 @@
           {
             "ko": "“자정에 다시 만나요.",
             "ruby": "",
-            "trans": "‘在午夜重逢吧。",
+            "trans": "‘午夜再会。",
             "paraEnd": false,
             "start": 0,
             "end": 0
@@ -1738,131 +2222,7 @@
             "end": 0
           }
         ],
-        "vocabDict": {
-          "사정없이": {
-            "word": "사정없이",
-            "pron": "sajeong-eopsi",
-            "pos": "부사",
-            "meaning": "无情地，狠命地，毫无留情地",
-            "example": "빗줄기가 창문을 사정없이 두드렸다.",
-            "exampleTrans": "雨点毫不留情地敲打着窗户。"
-          },
-          "막다른": {
-            "word": "막다르다",
-            "pron": "makdareuda",
-            "pos": "형용사",
-            "meaning": "死胡同的，绝路的，尽头无路的",
-            "example": "골목을 따라 걸어가다 보니 막다른 길에 다다랐다.",
-            "exampleTrans": "沿着小巷走过去，到了一个死胡同。"
-          },
-          "붙박여": {
-            "word": "붙박이다",
-            "pron": "butbagida",
-            "pos": "동사",
-            "meaning": "固定，钉死，停滞不动",
-            "example": "그 사건 이후 시계 바늘은 그 자리에 붙박여 버렸다.",
-            "exampleTrans": "那次事件之后，表针就停留在那个位置不动了。"
-          },
-          "일렁이며": {
-            "word": "일렁이다",
-            "pron": "illeong-ida",
-            "pos": "동사",
-            "meaning": "荡漾，起伏，晃动",
-            "example": "파도가 일렁이는 바다를 바라보았다.",
-            "exampleTrans": "望着波浪荡漾的大海。"
-          },
-          "차올랐다": {
-            "word": "차오르다",
-            "pron": "cha-oreuda",
-            "pos": "동사",
-            "meaning": "涌上，充满，溢出",
-            "example": "슬픔이 가슴속 깊은 곳에서 밀물처럼 차올랐다.",
-            "exampleTrans": "悲伤像潮水般从内心深处涌了上来。"
-          }
-        },
-        "expressions": [
-          {
-            "ko": "-건만",
-            "pron": "-geonman",
-            "meaning": "连接词尾。表示前句所陈述的事实与后句的实际情况相反，相当于‘虽然……但是……’、‘本以为……然而……’。",
-            "examples": [
-              {
-                "ko": "날씨가 좋건만 왜 집에만 있니?",
-                "trans": "天气这么好，为什么只待在家里？"
-              },
-              {
-                "ko": "며칠 동안 푹 쉬었건만 피로가 전혀 풀리지 않는다.",
-                "trans": "虽然好好休息了几天，但疲劳依然一点都没消除。"
-              }
-            ]
-          },
-          {
-            "ko": "-기가 무섭게",
-            "pron": "-giga museopge",
-            "meaning": "惯用语法。表示前一个动作或事件刚一结束，紧接着就发生了后面的动作，相当于‘一……就……’、‘刚……就……’。",
-            "examples": [
-              {
-                "ko": "벨이 울리기가 무섭게 학생들이 교실 밖으로 뛰어나갔다.",
-                "trans": "下课铃声一响，学生们就冲出了教室。"
-              },
-              {
-                "ko": "문을 열기가 무섭게 찬 바람이 안으로 들어왔다.",
-                "trans": "门一打开，冷风立刻吹了进来。"
-              }
-            ]
-          }
-        ],
-        "roleplay": {
-          "situation": "你饰演深夜在圣水洞雨夜中偶然走进‘勿忘书林’的瑞妍。看着原本故障的怀表重新走动，你试探性地询问店主韩道允是否曾经相识。",
-          "ko": "처음 뵙는 분인데… 우리, 전에 어디서 만난 적 있지 않나요?",
-          "pron": "Cheoeum boemneun bun-inde… uri, jeone eodiseo mannan jeok itji annayo?"
-        },
-        "quiz": [
-          {
-            "question": "瑞妍的怀表发生神奇的变化是在什么时刻？",
-            "options": [
-              "晚上 11 点 50 分",
-              "座钟敲响第 12 声的午夜",
-              "雨停的那一刻",
-              "老人维修怀表的时候"
-            ],
-            "answer": 1,
-            "explanation": "文中写道：‘열두 번째 울림이 공기 속으로 스며드는 순간... 초침이 째깍, 다시 숨을 쉬기 시작한 것이다.’，即午夜座钟敲响第12声时怀表恢复了走动。"
-          },
-          {
-            "question": "韩道允触碰到怀表后看到了什么幻象？",
-            "options": [
-              "1925年京城驿雨中等待的女人",
-              "40年前钟表店的老人",
-              "圣水洞红砖巷的雨夜",
-              "祖母去世时的场景"
-            ],
-            "answer": 0,
-            "explanation": "道允碰到怀表后看到京城驿（百年前的首尔站）的月台上有一位拿着怀表等待的女人，怀表内侧刻有‘1925’。"
-          },
-          {
-            "question": "下列哪个句子中 '-건만' 使用最恰当？",
-            "options": [
-              "열심히 공부했건만 시험 성적이 아쉽다.",
-              "비가 오건만 우산을 썼다.",
-              "배가 고프건만 밥을 많이 먹었다.",
-              "일찍 자건만 아침에 일찍 깨어났다."
-            ],
-            "answer": 0,
-            "explanation": "'-건만' 用于转折关系。‘虽然努力学习了，但考试成绩令人遗憾’语义逻辑搭配最恰当。"
-          },
-          {
-            "question": "文中单词 '붙박이다' 的含义是什么？",
-            "options": [
-              "在表面涂抹润滑油",
-              "固定停留在一个地方不动",
-              "快速向前走动",
-              "因受热而熔化"
-            ],
-            "answer": 1,
-            "explanation": "'붙박이다' 的原意是‘被钉住、固定停留在某处不动’，文中用来形容怀表指针死死停在 11 点 59 分。"
-          }
-        ],
+        "chunk": "우리, 전에 어디서 만난 적 있지 않나요?",
         "audioUrl": ""
       }
     },
