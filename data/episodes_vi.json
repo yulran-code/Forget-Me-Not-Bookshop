@@ -2229,5 +2229,1935 @@
     "ep": 1,
     "status": "Published",
     "shortsId": ""
+  },
+  {
+    "arc": "EP 1. Chủ nhân của chiếc đồng hồ bỏ túi đã ngừng chạy",
+    "title": "Tập 2: Vé tàu bên trong nắp đồng hồ",
+    "levels": {
+      "beginner": {
+        "chunkDesc": "Biểu hiện dùng khi phỏng đoán một sự việc trong quá khứ mà mình không biết chắc chắn. '-았/었을 거예요' có nghĩa là 'chắc là đã...'. '사람한테 있다' nghĩa là người đó đang giữ hoặc có món đồ đó. Vé còn lại chắc là người phụ nữ đó chờ đợi đã giữ.",
+        "vocabDict": {
+          "기억을": {
+            "word": "기억",
+            "pron": "gi-eok",
+            "pos": "Danh từ",
+            "meaning": "Ký ức, kỷ niệm",
+            "example": "그 일은 좋은 기억이에요.",
+            "exampleTrans": "Chuyện đó là một kỷ niệm đẹp."
+          },
+          "농담이죠": {
+            "word": "농담",
+            "pron": "nong-dam",
+            "pos": "Danh từ",
+            "meaning": "Lời nói đùa, chuyện đùa",
+            "example": "농담하지 마세요.",
+            "exampleTrans": "Xin đừng nói đùa nữa."
+          },
+          "뚜껑": {
+            "word": "뚜껑",
+            "pron": "ttu-kkeong",
+            "pos": "Danh từ",
+            "meaning": "Nắp (hộp, lọ, đồng hồ...)",
+            "example": "상자 뚜껑을 열었어요.",
+            "exampleTrans": "Tôi đã mở nắp hộp."
+          },
+          "눌러 보세요": {
+            "word": "누르다",
+            "pron": "nu-reu-da",
+            "pos": "Động từ",
+            "meaning": "Ấn, nhấn, bấm",
+            "example": "이 버튼을 눌러 보세요.",
+            "exampleTrans": "Hãy thử bấm nút này xem."
+          },
+          "기차표예요": {
+            "word": "기차표",
+            "pron": "gi-cha-pyo",
+            "pos": "Danh từ",
+            "meaning": "Vé tàu hỏa",
+            "example": "기차표를 예매했어요.",
+            "exampleTrans": "Tôi đã đặt vé tàu hỏa."
+          },
+          "떨려요": {
+            "word": "떨리다",
+            "pron": "tteol-li-da",
+            "pos": "Động từ",
+            "meaning": "Run rẩy, run lên (vì sợ hãi, xúc động)",
+            "example": "긴장해서 손이 떨려요.",
+            "exampleTrans": "Vì căng thẳng nên tay tôi run lên."
+          },
+          "고개를 저어요": {
+            "word": "고개를 젓다",
+            "pron": "go-gae-reul jeot-da",
+            "pos": "Cụm động từ",
+            "meaning": "Lắc đầu",
+            "example": "그는 아니라고 고개를 저었어요.",
+            "exampleTrans": "Anh ấy đã lắc đầu nói không phải."
+          },
+          "부탁을": {
+            "word": "부탁",
+            "pron": "bu-tak",
+            "pos": "Danh từ",
+            "meaning": "Lời nhờ vả, sự thỉnh cầu",
+            "example": "부탁이 하나 있어요.",
+            "exampleTrans": "Tôi có một lời nhờ cậy."
+          },
+          "그쳤어요": {
+            "word": "그치다",
+            "pron": "geu-chi-da",
+            "pos": "Động từ",
+            "meaning": "Tạnh, ngừng, ngớt (mưa, tuyết...)",
+            "example": "비가 곧 그칠 거예요.",
+            "exampleTrans": "Mưa sẽ tạnh sớm thôi."
+          },
+          "수첩이": {
+            "word": "수첩",
+            "pron": "su-cheop",
+            "pos": "Danh từ",
+            "meaning": "Sổ tay nhỏ",
+            "example": "수첩에 전화번호를 적었어요.",
+            "exampleTrans": "Tôi đã ghi số điện thoại vào sổ tay."
+          }
+        },
+        "expressions": [
+          {
+            "ko": "-(으)면 (12시가 되면)",
+            "pron": "-(eu)myeon (yeol-du-si-ga doe-myeon)",
+            "meaning": "Cấu trúc mang nghĩa 'nếu / khi / hễ cứ...', dùng để diễn tả điều kiện hoặc thời điểm dẫn đến hành động tiếp theo. Thân động từ/tính từ có patchim dùng '-으면', không có patchim dùng '-면'.",
+            "examples": [
+              {
+                "ko": "봄이 오면 꽃이 피어요.",
+                "trans": "Khi mùa xuân đến, hoa sẽ nở rộ."
+              },
+              {
+                "ko": "시간이 있으면 같이 밥 먹어요.",
+                "trans": "Nếu có thời gian thì cùng ăn cơm nhé."
+              }
+            ]
+          },
+          {
+            "ko": "-아/어 보세요 (눌러 보세요)",
+            "pron": "-a/eo bo-se-yo (nul-leo bo-se-yo)",
+            "meaning": "Được kết hợp từ '-아/어 보다' (thử làm gì) và đuôi yêu cầu lịch sự '-세요'. Mang nghĩa 'hãy thử làm việc gì đó xem sao'.",
+            "examples": [
+              {
+                "ko": "이 음식을 한번 먹어 보세요.",
+                "trans": "Hãy thử ăn món này một lần xem sao."
+              },
+              {
+                "ko": "책을 한번 읽어 보세요.",
+                "trans": "Hãy thử đọc cuốn sách xem sao."
+              }
+            ]
+          },
+          {
+            "ko": "-았/었을 거예요 (있었을 거예요)",
+            "pron": "-at/eot-seul geo-ye-yo (i-sseo-sseul geo-ye-yo)",
+            "meaning": "Cấu trúc dùng để phỏng đoán một sự việc đã xảy ra trong quá khứ mà người nói không hoàn toàn chắc chắn ('chắc là đã...').",
+            "examples": [
+              {
+                "ko": "어제 피곤했을 거예요.",
+                "trans": "Hôm qua chắc là anh ấy đã mệt lắm."
+              },
+              {
+                "ko": "그 사람도 몰랐을 거예요.",
+                "trans": "Chắc người đó cũng đã không biết đâu."
+              }
+            ]
+          },
+          {
+            "ko": "-(으)ㄴ 것 같아요 (도윤의 말이 진짜인 것 같아요)",
+            "pron": "-(eu)n geot ga-ta-yo (do-yu-nui ma-ri jin-jja-in geot ga-ta-yo)",
+            "meaning": "Cấu trúc diễn đạt ý kiến, suy nghĩ cá nhân một cách nhẹ nhàng, khiêm tốn: 'hình như là...', 'có vẻ như...'. Dùng danh từ + '인 것 같아요' để nói 'có vẻ là danh từ'.",
+            "examples": [
+              {
+                "ko": "이 영화는 정말 재미있는 것 같아요.",
+                "trans": "Bộ phim này có vẻ thực sự rất hay."
+              },
+              {
+                "ko": "내일은 날씨가 좋을 것 같아요.",
+                "trans": "Ngày mai thời tiết dường như sẽ đẹp."
+              }
+            ]
+          },
+          {
+            "ko": "높임말 (태어나셨어요, 안 계셨어요)",
+            "pron": "no-pim-mal (tae-eo-na-syeo-sseo-yo, an gye-syeo-sseo-yo)",
+            "meaning": "Kính ngữ trong tiếng Hàn dùng khi nói về người lớn tuổi (ông bà, cha mẹ). Thêm '-시-' vào thân động từ (태어나시다), hoặc dùng từ tôn kính đặc biệt như '계시다' (ở/tồn tại) thay cho '있다'.",
+            "examples": [
+              {
+                "ko": "할아버지께서 집에 계세요.",
+                "trans": "Ông đang ở nhà ạ."
+              },
+              {
+                "ko": "선생님께서 말씀하셨어요.",
+                "trans": "Thầy giáo đã nói rồi ạ."
+              }
+            ]
+          }
+        ],
+        "roleplay": {
+          "situation": "Bạn là Doyun, đang bình tĩnh giải thích cho Seoyeon hiểu về năng lực kỳ lạ của bản thân mỗi khi đến nửa đêm.",
+          "ko": "저는 12시가 되면 오래된 물건의 기억을 봐요.",
+          "pron": "jeo-neun yeol-du-si-ga doe-myeon o-rae-doen mul-geo-nui gi-eo-geul bwa-yo."
+        },
+        "quiz": [
+          {
+            "question": "Seoyeon đã tìm thấy thứ gì được giấu bên dưới chiếc nắp phụ của đồng hồ?",
+            "options": [
+              "Bức thư tình viết tay",
+              "Một chiếc vé tàu cũ",
+              "Chìa khóa mở cửa hiệu sách",
+              "Một bức ảnh chân dung"
+            ],
+            "answer": 1,
+            "explanation": "Trong đoạn văn [17]-[18], Seoyeon mở nắp và thấy '안에 작은 종이가 있어요. 아주 오래된 기차표예요' (Bên trong có mảnh giấy nhỏ. Đó là một chiếc vé tàu rất cũ)."
+          },
+          {
+            "question": "Tại sao Seoyeon lại cảm thấy kỳ lạ và lắc đầu khi nhìn thấy năm trên chiếc vé tàu (1925)?",
+            "options": [
+              "Vì bà của cô ấy đến năm 1952 mới sinh ra",
+              "Vì chiếc vé đó là vé giả mạo",
+              "Vì ga Gyeongseong chưa từng tồn tại",
+              "Vì bà cô ấy chưa từng đi tàu bao giờ"
+            ],
+            "answer": 0,
+            "explanation": "Câu [26]-[27] nêu rõ: '할머니는 1952년에 태어나셨어요. 1925년에는 안 계셨어요.' (Bà sinh năm 1952, năm 1925 bà còn chưa ra đời)."
+          },
+          {
+            "question": "Biểu hiện nào sau đây dùng để phỏng đoán một sự việc trong quá khứ mang nghĩa 'chắc là đã...'?",
+            "options": [
+              "-아/어 보세요",
+              "-(으)면",
+              "-았/었을 거예요",
+              "-고 싶어요"
+            ],
+            "answer": 2,
+            "explanation": "'-았/었을 거예요' là ngữ pháp dùng để dự đoán, phỏng đoán việc trong quá khứ."
+          },
+          {
+            "question": "Dòng chữ được viết ở trang cuối cùng trong cuốn sổ tay của bà Seoyeon ghi điều gì?",
+            "options": [
+              "Hãy bán chiếc đồng hồ này đi",
+              "Không bao giờ được mở chiếc đồng hồ ra",
+              "Nếu đồng hồ chạy lại, hãy tìm đến Tiệm sách Mulmang",
+              "Hãy đón chuyến tàu đêm lúc 12 giờ"
+            ],
+            "answer": 2,
+            "explanation": "Câu [53] trích lời ghi chép của bà: '시계가 다시 움직이면, 물망서림을 찾아갈 것.' (Nếu đồng hồ chạy lại, hãy tìm đến Tiệm sách Mulmang)."
+          }
+        ],
+        "sentences": [
+          {
+            "ko": "12시 1분이에요.",
+            "ruby": "12시|yeol-du-si 1분이에요.|il-bu-ni-e-yo.",
+            "trans": "Bây giờ là 12 giờ 1 phút.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "책방이 아주 조용해요.",
+            "ruby": "책방이|chaek-bang-i 아주|a-ju 조용해요.|jo-yong-hae-yo.",
+            "trans": "Hiệu sách rất yên tĩnh.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연이 도윤을 봐요.",
+            "ruby": "서연이|seo-yeo-ni 도윤을|do-yu-neul 봐요.|bwa-yo.",
+            "trans": "Seoyeon nhìn Doyun.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“방금 뭐였어요?",
+            "ruby": "“방금|“bang-geum 뭐였어요?|mwo-yeo-sseo-yo?",
+            "trans": "“Vừa rồi là chuyện gì vậy ạ?",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "얼굴이 왜 그래요?”",
+            "ruby": "얼굴이|eol-gu-ri 왜|wae 그래요?”|geu-rae-yo?”",
+            "trans": "Sao sắc mặt anh lại như vậy?”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤이 잠깐 생각해요.",
+            "ruby": "도윤이|do-yu-ni 잠깐|jam-kkan 생각해요.|saeng-ga-khae-yo.",
+            "trans": "Doyun suy nghĩ một lát.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그리고 말해요.",
+            "ruby": "그리고|geu-ri-go 말해요.|mal-hae-yo.",
+            "trans": "Và anh nói.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“저는 12시가 되면 오래된 물건의 기억을 봐요.”",
+            "ruby": "“저는|“jeo-neun 12시가|yeol-du-si-ga 되면|doe-myeon 오래된|o-rae-doen 물건의|mul-geo-nui 기억을|gi-eo-geul 봐요.”|bwa-yo.”",
+            "trans": "“Tôi hễ cứ đến 12 giờ là nhìn thấy ký ức của những đồ vật cũ.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“네?",
+            "ruby": "“네?|“ne?",
+            "trans": "“Dạ?",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "농담이죠?”",
+            "ruby": "농담이죠?”|nong-da-mi-jyo?”",
+            "trans": "Anh đang đùa đúng không?”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“아까 비 오는 기차역이 보였어요.",
+            "ruby": "“아까|“a-kka 비|bi 오는|o-neun 기차역이|gi-cha-yeo-gi 보였어요.|bo-yeo-sseo-yo.",
+            "trans": "“Vừa nãy tôi đã nhìn thấy một ga tàu trời mưa.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "한 여자가 이 시계를 들고 있었어요.",
+            "ruby": "한|han 여자가|yeo-ja-ga 이|i 시계를|si-gye-reul 들고|deul-go 있었어요.|i-sseo-sseo-yo.",
+            "trans": "Một người phụ nữ đang cầm chiếc đồng hồ này.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그 여자가 시계 안에 뭔가를 넣었어요.",
+            "ruby": "그|geu 여자가|yeo-ja-ga 시계|si-gye 안에|a-ne 뭔가를|mwon-ga-reul 넣었어요.|neo-eo-sseo-yo.",
+            "trans": "Người phụ nữ đó đã nhét thứ gì đó vào trong đồng hồ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "뚜껑 안쪽을 한번 눌러 보세요.”",
+            "ruby": "뚜껑|ttu-kkeong 안쪽을|an-jjo-geul 한번|han-beon 눌러|nul-leo 보세요.”|bo-se-yo.”",
+            "trans": "Cô hãy thử ấn vào mặt trong của nắp xem sao.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연이 뚜껑 안쪽을 눌러요.",
+            "ruby": "서연이|seo-yeo-ni 뚜껑|ttu-kkeong 안쪽을|an-jjo-geul 눌러요.|nul-leo-yo.",
+            "trans": "Seoyeon ấn vào mặt trong của nắp.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "딸깍.",
+            "ruby": "딸깍.|ttal-kkak.",
+            "trans": "Tách.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "얇은 뚜껑이 하나 더 열려요.",
+            "ruby": "얇은|yal-beun 뚜껑이|ttu-kkeong-i 하나|ha-na 더|deo 열려요.|yeol-lyeo-yo.",
+            "trans": "Một chiếc nắp mỏng khác lại mở ra.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "안에 작은 종이가 있어요.",
+            "ruby": "안에|a-ne 작은|ja-geun 종이가|jong-i-ga 있어요.|i-sseo-yo.",
+            "trans": "Bên trong có một mảnh giấy nhỏ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "아주 오래된 기차표예요.",
+            "ruby": "아주|a-ju 오래된|o-rae-doen 기차표예요.|gi-cha-pyo-ye-yo.",
+            "trans": "Đó là một chiếc vé tàu rất cũ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "'경성역 → 부산, 1925년 10월 15일, 밤 12시.'",
+            "ruby": "'경성역|'gyeong-seong-yeok →|hwasalpyo 부산,|bu-san, 1925년|cheon-gu-baek-i-sib-o-nyeon 10월|si-wol 15일,|si-bo-il, 밤|bam 12시.'|yeol-du-si.'",
+            "trans": "'Ga Gyeongseong → Busan, ngày 15 tháng 10 năm 1925, 12 giờ đêm.'",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연의 손이 떨려요.",
+            "ruby": "서연의|seo-yeo-nui 손이|so-ni 떨려요.|tteol-lyeo-yo.",
+            "trans": "Tay của Seoyeon run lên.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤의 말이 진짜예요.",
+            "ruby": "도윤의|do-yu-nui 말이|ma-ri 진짜예요.|jin-jja-ye-yo.",
+            "trans": "Lời nói của Doyun là thật.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“표가 한 장만 있네요.",
+            "ruby": "“표가|“pyo-ga 한|han 장만|jang-man 있네요.|in-ne-yo.",
+            "trans": "“Chỉ có một chiếc vé thôi nhỉ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "다른 한 장은 그 여자가 기다린 사람한테 있었을 거예요.”",
+            "ruby": "다른|da-reun 한|han 장은|ja-ngun 그|geu 여자가|yeo-ja-ga 기다린|gi-da-rin 사람한테|sa-ram-han-te 있었을|i-sseo-sseul 거예요.”|geo-ye-yo.”",
+            "trans": "Chiếc vé còn lại chắc là người mà cô ấy chờ đã giữ rồi.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연이 고개를 저어요.",
+            "ruby": "서연이|seo-yeo-ni 고개를|go-gae-reul 저어요.|jeo-eo-yo.",
+            "trans": "Seoyeon lắc đầu.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“이상해요.",
+            "ruby": "“이상해요.|“i-sang-hae-yo.",
+            "trans": "“Lạ thật.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "할머니는 1952년에 태어나셨어요.",
+            "ruby": "할머니는|hal-meo-ni-neun 1952년에|cheon-gu-baek-o-sib-i-nyeon-e 태어나셨어요.|tae-eo-na-syeo-sseo-yo.",
+            "trans": "Bà tôi sinh năm 1952.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "1925년에는 안 계셨어요.”",
+            "ruby": "1925년에는|cheon-gu-baek-i-sib-o-nyeon-e-neun 안|an 계셨어요.”|gye-syeo-sseo-yo.”",
+            "trans": "Năm 1925 bà còn chưa ra đời cơ mà.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그럼 이 시계는 누구의 시계예요?",
+            "ruby": "그럼|geu-reom 이|i 시계는|si-gye-neun 누구의|nu-gu-ui 시계예요?|si-gye-ye-yo?",
+            "trans": "Vậy thì chiếc đồng hồ này là của ai?",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연은 할머니의 마지막 말이 생각나요.",
+            "ruby": "서연은|seo-yeo-neun 할머니의|hal-meo-ni-ui 마지막|ma-ji-mak 말이|ma-ri 생각나요.|saeng-gang-na-yo.",
+            "trans": "Seoyeon nhớ lại lời trăng trối của bà.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "병원에서 할머니가 말했어요.",
+            "ruby": "병원에서|byeong-wo-ne-seo 할머니가|hal-meo-ni-ga 말했어요.|mal-hae-sseo-yo.",
+            "trans": "Ở bệnh viện, bà đã nói.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“그 시계… 주인한테 꼭 돌려줘야 해.”",
+            "ruby": "“그|“geu 시계…|si-gye… 주인한테|ju-in-han-te 꼭|kkok 돌려줘야|dol-lyeo-jwo-ya 해.”|hae.”",
+            "trans": "“Chiếc đồng hồ đó… nhất định phải trả lại cho chủ nhân của nó.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“그때는 무슨 말인지 몰랐어요.",
+            "ruby": "“그때는|“geu-ttae-neun 무슨|mu-seun 말인지|ma-rin-ji 몰랐어요.|mol-la-sseo-yo.",
+            "trans": "“Lúc đó tôi đã không hiểu là có ý gì.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "할머니 시계가 아니었어요.”",
+            "ruby": "할머니|hal-meo-ni 시계가|si-gye-ga 아니었어요.”|a-ni-eo-sseo-yo.”",
+            "trans": "Đó không phải là đồng hồ của bà.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“도와주세요.",
+            "ruby": "“도와주세요.|“do-wa-ju-se-yo.",
+            "trans": "“Xin hãy giúp tôi.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "할머니 부탁을 들어 드리고 싶어요.”",
+            "ruby": "할머니|hal-meo-ni 부탁을|bu-ta-geul 들어|deu-reo 드리고|deu-ri-go 싶어요.”|si-peo-yo.”",
+            "trans": "Tôi muốn thực hiện lời nhờ vả của bà.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“물건의 기억은 12시부터 1시까지만 보여요.",
+            "ruby": "“물건의|“mul-geo-nui 기억은|gi-eo-geun 12시부터|yeol-du-si-bu-teo 1시까지만|han-si-kka-ji-man 보여요.|bo-yeo-yo.",
+            "trans": "“Ký ức của đồ vật chỉ nhìn thấy từ 12 giờ đến 1 giờ thôi.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "내일 12시에 다시 오세요.”",
+            "ruby": "내일|nae-il 12시에|yeol-du-si-e 다시|da-si 오세요.”|o-se-yo.”",
+            "trans": "Ngày mai 12 giờ cô hãy quay lại nhé.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤은 말하지 않아요.",
+            "ruby": "도윤은|do-yu-neun 말하지|mal-ha-ji 않아요.|a-na-yo.",
+            "trans": "Doyun không nói gì nữa.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "사실 도윤은 그 여자를 꿈에서 자주 봤어요.",
+            "ruby": "사실|sa-sil 도윤은|do-yu-neun 그|geu 여자를|yeo-ja-reul 꿈에서|kku-me-seo 자주|ja-ju 봤어요.|bwa-sseo-yo.",
+            "trans": "Thật ra Doyun đã thường xuyên nhìn thấy người phụ nữ đó trong giấc mơ.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "땡.",
+            "ruby": "땡.|ttaeng.",
+            "trans": "Boong.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "1시예요.",
+            "ruby": "1시예요.|han-si-ye-yo.",
+            "trans": "Đã 1 giờ rồi.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "비가 그쳤어요.",
+            "ruby": "비가|bi-ga 그쳤어요.|geu-chyeo-sseo-yo.",
+            "trans": "Mưa đã tạnh.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연이 책방을 나와요.",
+            "ruby": "서연이|seo-yeo-ni 책방을|chaek-bang-eul 나와요.|na-wa-yo.",
+            "trans": "Seoyeon bước ra khỏi hiệu sách.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "조금 걷고 뒤를 봐요.",
+            "ruby": "조금|jo-geum 걷고|geot-go 뒤를|dwi-reul 봐요.|bwa-yo.",
+            "trans": "Đi được một đoạn, cô nhìn lại phía sau.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "책방의 불이 꺼져 있어요.",
+            "ruby": "책방의|chaek-bang-ui 불이|bu-ri 꺼져|kkeo-jyeo 있어요.|i-sseo-yo.",
+            "trans": "Đèn của hiệu sách đã tắt.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "간판도 달라요.",
+            "ruby": "간판도|gan-pan-do 달라요.|dal-la-yo.",
+            "trans": "Biển hiệu cũng khác đi.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "'헌책방, 오전 10시~오후 6시.'",
+            "ruby": "'헌책방,|'heon-chaek-bang, 오전|o-jeon 10시~오후|yeol-si-o-hu 6시.'|yeo-seot-si.'",
+            "trans": "'Hiệu sách cũ, 10 giờ sáng ~ 6 giờ chiều.'",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "평범한 헌책방이에요.",
+            "ruby": "평범한|pyeong-beom-han 헌책방이에요.|heon-chaek-bang-i-e-yo.",
+            "trans": "Đó chỉ là một hiệu sách cũ bình thường.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "집에 와서 서연은 할머니의 상자를 열어요.",
+            "ruby": "집에|ji-be 와서|wa-seo 서연은|seo-yeo-neun 할머니의|hal-meo-ni-ui 상자를|sang-ja-reul 열어요.|yeo-reo-yo.",
+            "trans": "Về đến nhà, Seoyeon mở chiếc hộp của bà ra.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "안에 오래된 수첩이 있어요.",
+            "ruby": "안에|a-ne 오래된|o-rae-doen 수첩이|su-cheo-bi 있어요.|i-sseo-yo.",
+            "trans": "Bên trong có một cuốn sổ tay cũ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "마지막 페이지에 할머니의 글씨가 있어요.",
+            "ruby": "마지막|ma-ji-mak 페이지에|pei-ji-e 할머니의|hal-meo-ni-ui 글씨가|geul-ssi-ga 있어요.|i-sseo-yo.",
+            "trans": "Ở trang cuối cùng có chữ viết tay của bà.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“1972년.",
+            "ruby": "“1972년.|“cheon-gu-baek-chil-sib-i-nyeon.",
+            "trans": "“Năm 1972.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "시계가 다시 움직이면, 물망서림을 찾아갈 것.”",
+            "ruby": "시계가|si-gye-ga 다시|da-si 움직이면,|um-ji-gi-myeon, 물망서림을|mul-mang-seo-ri-meul 찾아갈|cha-ja-gal 것.”|geot.”",
+            "trans": "Nếu đồng hồ chạy lại, hãy tìm đến Tiệm sách Mulmang.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          }
+        ],
+        "chunk": "다른 한 장은 그 여자가 기다린 사람한테 있었을 거예요.",
+        "audioUrl": ""
+      },
+      "intermediate": {
+        "chunkDesc": "Biểu hiện này dùng khi suy đoán về một việc trong quá khứ và nghĩ rằng đối phương cũng sẽ đồng tình. Đuôi câu '-았/었겠죠' tạo nên sắc thái đó. '기다리던' mang nghĩa lúc đó đang liên tục chờ đợi, tạo cảm giác khác với '기다린' vốn chỉ hành động xảy ra một lần.",
+        "vocabDict": {
+          "망설이다가": {
+            "word": "망설이다",
+            "pron": "mangseorida",
+            "pos": "Động từ",
+            "meaning": "chần chừ, do dự, ngập ngừng",
+            "example": "그는 한참 망설이다가 전화를 걸었다.",
+            "exampleTrans": "Anh ấy ngập ngừng một hồi lâu rồi mới bấm số gọi điện."
+          },
+          "입을 열었다": {
+            "word": "입을 열다",
+            "pron": "ibeul yeolda",
+            "pos": "Cụm động từ",
+            "meaning": "mở lời, lên tiếng nói",
+            "example": "그녀는 깊은 한숨을 쉬고는 입을 열었다.",
+            "exampleTrans": "Cô ấy thở dài một hơi thật sâu rồi mới cất lời."
+          },
+          "반신반의하며": {
+            "word": "반신반의하다",
+            "pron": "bansinban-uihada",
+            "pos": "Động từ",
+            "meaning": "bán tín bán nghi, nửa tin nửa ngờ",
+            "example": "나는 그의 말을 반신반의하며 따라갔다.",
+            "exampleTrans": "Tôi vừa nửa tin nửa ngờ lời anh ấy vừa đi theo."
+          },
+          "속뚜껑이": {
+            "word": "속뚜껑",
+            "pron": "sokttukkeong",
+            "pos": "Danh từ",
+            "meaning": "nắp trong, nắp phụ bên trong",
+            "example": "용기 안쪽에 얇은 속뚜껑이 하나 더 있다.",
+            "exampleTrans": "Phía bên trong chiếc hộp còn có thêm một nắp phụ mỏng nữa."
+          },
+          "누런": {
+            "word": "누렇다",
+            "pron": "nureota",
+            "pos": "Tính từ",
+            "meaning": "vàng úa, ngả vàng (màu vàng đậm hoặc cũ)",
+            "example": "오래된 책장 사이에 누런 편지지가 끼워져 있었다.",
+            "exampleTrans": "Giữa những trang sách cũ có kẹp một tờ giấy thư ngả vàng."
+          },
+          "정신이 없으셔서": {
+            "word": "정신이 없다",
+            "pron": "jeongsini eopda",
+            "pos": "Cụm tính từ",
+            "meaning": "không tỉnh táo, mê man (dùng kính ngữ)",
+            "example": "할아버지는 열이 너무 심해 정신이 없으셨다.",
+            "exampleTrans": "Ông bị sốt cao quá nên đã không còn tỉnh táo."
+          },
+          "끝내": {
+            "word": "끝내",
+            "pron": "kkeutnae",
+            "pos": "Phó từ",
+            "meaning": "cuối cùng, rốt cuộc (thường đi với vế phủ định)",
+            "example": "그는 비밀을 끝내 털어놓지 않았다.",
+            "exampleTrans": "Rốt cuộc anh ấy đã không chịu hé răng kể ra bí mật."
+          },
+          "무심코": {
+            "word": "무심코",
+            "pron": "musimko",
+            "pos": "Phó từ",
+            "meaning": "vô tình, vô thức, không để ý",
+            "example": "길을 걷다가 무심코 하늘을 올려다보았다.",
+            "exampleTrans": "Đang đi dạo trên đường, tôi vô thức ngước nhìn lên bầu trời."
+          },
+          "유품": {
+            "word": "유품",
+            "pron": "yupum",
+            "pos": "Danh từ",
+            "meaning": "di vật, kỷ vật người đã khuất để lại",
+            "example": "가족들은 고인의 유품을 정리하기 시작했다.",
+            "exampleTrans": "Gia đình bắt đầu thu dọn những di vật của người quá cố."
+          },
+          "숨이 멎는": {
+            "word": "숨이 멎다",
+            "pron": "sumi meotda",
+            "pos": "Động từ",
+            "meaning": "nghẹt thở, nín thở, chết lặng vì ngạc nhiên/sợ hãi",
+            "example": "그 광경을 본 순간 숨이 멎는 듯했다.",
+            "exampleTrans": "Khoảnh khắc nhìn thấy cảnh tượng đó, tôi như nín thở."
+          }
+        },
+        "expressions": [
+          {
+            "ko": "-다가 (도윤은 한참 망설이다가 입을 열었다.)",
+            "pron": "-daga (doyuneun hancham mangseoridaga ibeul yeoreotda.)",
+            "meaning": "Diễn tả một hành động đang diễn ra thì bị ngắt quãng hoặc chuyển sang một hành động khác. Thường dịch là 'đang... thì...'.",
+            "examples": [
+              {
+                "ko": "책을 읽다가 깜빡 잠이 들었어요.",
+                "trans": "Tôi đang đọc sách thì ngủ thiếp đi lúc nào không hay."
+              },
+              {
+                "ko": "길을 걷다가 친구를 우연히 마주쳤어요.",
+                "trans": "Đang đi bộ trên đường thì tôi tình cờ chạm mặt bạn."
+              }
+            ]
+          },
+          {
+            "ko": "-자 (뚜껑 안쪽을 누르자, 딸깍 소리와 함께 얇은 속뚜껑이 하나 더 열렸다.)",
+            "pron": "-ja (ttukkeong anjjogeul neureoja, ttalkkak soriwa hamkke yalbeun sokttukkeongi hana deo yeollyeotda.)",
+            "meaning": "Diễn tả ngay sau khi hành động ở vế trước xảy ra thì hành động hoặc kết quả ở vế sau tiếp nối ngay tức thì ('vừa mới... thì...').",
+            "examples": [
+              {
+                "ko": "창문을 열자 시원한 바람이 불어왔다.",
+                "trans": "Vừa mở cửa sổ ra thì làn gió mát ùa vào."
+              },
+              {
+                "ko": "선생님이 들어오시자 교실이 조용해졌다.",
+                "trans": "Thầy giáo vừa bước vào thì cả lớp lập tức im lặng."
+              }
+            ]
+          },
+          {
+            "ko": "-더라고요 (시계 안에 무언가를 접어서 넣더라고요.)",
+            "pron": "-deoragoyo (sigye ane mueon-gareul jeobeoseo neotdeoragoyo.)",
+            "meaning": "Dùng để truyền đạt lại cho người nghe về một sự thật, hành động mà bản thân trực tiếp chứng kiến hoặc trải nghiệm trong quá khứ.",
+            "examples": [
+              {
+                "ko": "그 식당에 가 봤는데 음식이 정말 맛있더라고요.",
+                "trans": "Tôi đã đến quán ăn đó rồi, thức ăn ngon thật đấy."
+              },
+              {
+                "ko": "어제 민수 씨를 봤는데 머리를 짧게 잘랐더라고요.",
+                "trans": "Hôm qua tôi gặp Min-soo, thấy cậu ấy cắt tóc ngắn rồi đấy."
+              }
+            ]
+          },
+          {
+            "ko": "-(으)ㄹ 법하다 (어디에나 있을 법한 평범한 헌책방이었다.)",
+            "pron": "-(eu)l beophada (eodiena isseul beophan pyeongbeomhan heonchaekbang-ieotda.)",
+            "meaning": "Diễn tả việc một tình huống hoặc hành động nào đó rất có khả năng hoặc đương nhiên sẽ xảy ra theo lẽ thường ('có lẽ là', 'có vẻ như dễ có').",
+            "examples": [
+              {
+                "ko": "누구나 한 번쯤은 겪었을 법한 일이에요.",
+                "trans": "Đó là chuyện mà có lẽ ai cũng từng trải qua một lần."
+              },
+              {
+                "ko": "그 정도 노력했으면 성공할 법도 해요.",
+                "trans": "Nỗ lực đến mức đó thì việc thành công cũng là điều dễ hiểu thôi."
+              }
+            ]
+          },
+          {
+            "ko": "-(으)ㄴ 줄 알았다 (그때는 정신이 없으셔서 하신 말씀인 줄 알았어요.)",
+            "pron": "-(eu)n jul aratda (geuttaeneun jeongsini eopseosyeoseo hasin malsseumin jul arasseoyo.)",
+            "meaning": "Diễn tả việc người nói trước đó đã nghĩ một việc gì là như vậy, nhưng trên thực tế lại không phải (nghĩ lầm, tưởng rằng).",
+            "examples": [
+              {
+                "ko": "오늘이 일요일인 줄 알고 늦잠을 잤어요.",
+                "trans": "Tôi cứ tưởng hôm nay là Chủ nhật nên đã ngủ nướng."
+              },
+              {
+                "ko": "그 사람이 제 친구인 줄 알고 아는 척했어요.",
+                "trans": "Tôi cứ tưởng người đó là bạn mình nên đã chạy đến bắt chuyện."
+              }
+            ]
+          },
+          {
+            "ko": "-았/었겠죠 (나머지 한 장은 아마 그 여자가 기다리던 사람이 갖고 있었겠죠.)",
+            "pron": "-at/eotgetjyo (nameoji han jangeun ama geu yeojaga gidarideon sarami gatgo isseotgetjyo.)",
+            "meaning": "Dùng để suy đoán về một việc trong quá khứ với niềm tin rằng người nghe cũng sẽ đồng ý với phỏng đoán đó của mình ('chắc là đã... nhỉ').",
+            "examples": [
+              {
+                "ko": "어제 비가 많이 와서 다들 집에 일찍 들어갔겠죠.",
+                "trans": "Hôm qua mưa to thế chắc là ai cũng về nhà sớm rồi nhỉ."
+              },
+              {
+                "ko": "그 소식을 듣고 많이 놀랐겠죠?",
+                "trans": "Nghe tin đó xong chắc là cậu ấy ngạc nhiên lắm nhỉ?"
+              }
+            ]
+          }
+        ],
+        "roleplay": {
+          "situation": "Bạn đang cầu xin chủ hiệu sách giúp bạn giải mã bí ẩn chiếc đồng hồ để thực hiện tâm nguyện của người bà đã khuất.",
+          "ko": "도와주세요. 할머니의 마지막 부탁을 꼭 들어 드리고 싶어요.",
+          "pron": "Dowajuseyo. Halmeoni-ui majimak butageul kkok deureo deurigo sipeoyo."
+        },
+        "quiz": [
+          {
+            "question": "Trong câu '나머지 한 장은 아마 그 여자가 기다리던 사람이 갖고 있었겠죠', ngữ pháp '-았/었겠죠' thể hiện điều gì?",
+            "options": [
+              "Phủ nhận một hành động trong quá khứ",
+              "Suy đoán về quá khứ và tìm kiếm sự đồng thuận từ người nghe",
+              "Yêu cầu người nghe thực hiện một hành động ngay lập tức",
+              "Bày tỏ sự tiếc nuối về việc chưa hoàn thành"
+            ],
+            "answer": 1,
+            "explanation": "Đuôi ngữ pháp '-았/었겠죠' dùng để suy đoán về một tình huống trong quá khứ kết hợp với '-죠' nhằm tìm kiếm sự đồng cảm hoặc đồng ý từ đối phương ('chắc là đã... rồi nhỉ')."
+          },
+          {
+            "question": "Từ nào sau đây mang nghĩa là 'kỷ vật hoặc đồ dùng của người đã khuất'?",
+            "options": [
+              "속뚜껑",
+              "유품",
+              "간판",
+              "기차표"
+            ],
+            "answer": 1,
+            "explanation": "'유품' (di vật) là đồ đạc người đã qua đời để lại."
+          },
+          {
+            "question": "Điền cấu trúc phù hợp vào chỗ trống: '그때는 거짓말인 줄 모르고 진짜인 ______.' (Lúc đó tôi cứ tưởng là thật).",
+            "options": [
+              "알 법했어요",
+              "알더라고요",
+              "알았어요",
+              "알자마자"
+            ],
+            "answer": 2,
+            "explanation": "Cấu trúc '-(으)ㄴ 줄 알았다' dùng khi trước đó cứ ngỡ/tưởng một điều gì nhưng thực tế lại khác. Dạng kính ngữ quá khứ là '알았어요'."
+          },
+          {
+            "question": "Biểu hiện '입을 열었다' trong văn cảnh của bài đọc có ý nghĩa tương đương với hành động nào?",
+            "options": [
+              "Bắt đầu ăn uống",
+              "Ngáp vì mệt mỏi",
+              "Bắt đầu lên tiếng nói",
+              "Mỉm cười nhẹ nhàng"
+            ],
+            "answer": 2,
+            "explanation": "'입을 열다' là một quán dụng ngữ có nghĩa là cất lời, bắt đầu mở miệng nói sau một hồi im lặng."
+          }
+        ],
+        "sentences": [
+          {
+            "ko": "12시 1분.",
+            "ruby": "",
+            "trans": "12 giờ 1 phút.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "책방 안에는 빗소리만 들렸다.",
+            "ruby": "",
+            "trans": "Trong hiệu sách chỉ còn nghe thấy tiếng mưa rơi.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연은 하얗게 질린 도윤의 얼굴을 바라보았다.",
+            "ruby": "",
+            "trans": "Seo-yeon nhìn chăm chú vào khuôn mặt tái nhợt của Do-yoon.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“방금… 무슨 일이에요?",
+            "ruby": "",
+            "trans": "“Vừa rồi… có chuyện gì vậy ạ?",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "왜 그런 표정을 지으세요?”",
+            "ruby": "",
+            "trans": "Sao anh lại có vẻ mặt như thế?”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤은 한참 망설이다가 입을 열었다.",
+            "ruby": "",
+            "trans": "Do-yoon ngập ngừng một lúc lâu rồi mới mở lời.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“믿기 어려우시겠지만, 저는 자정이 되면 오래된 물건에 남은 기억을 볼 수 있어요.”",
+            "ruby": "",
+            "trans": "“Dù có vẻ khó tin, nhưng cứ hễ đến nửa đêm là tôi lại có thể nhìn thấy ký ức lưu lại trên những món đồ cũ.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“네?",
+            "ruby": "",
+            "trans": "“Dạ?",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "지금 농담하시는 거죠?”",
+            "ruby": "",
+            "trans": "Bây giờ anh đang đùa đấy à?”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“방금 비 오는 경성역이 보였어요.",
+            "ruby": "",
+            "trans": "“Vừa rồi tôi đã nhìn thấy ga Gyeongseong dưới trời mưa.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "한 여자가 이 시계를 꼭 쥐고 누군가를 기다리고 있었는데, 시계 안에 무언가를 접어서 넣더라고요.",
+            "ruby": "",
+            "trans": "Một người phụ nữ nắm chặt chiếc đồng hồ này và đợi ai đó, rồi cô ấy gấp một thứ gì đó bỏ vào bên trong đồng hồ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "뚜껑 안쪽을 한번 눌러 보세요.”",
+            "ruby": "",
+            "trans": "Cô hãy thử ấn vào mặt trong của nắp xem.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연이 반신반의하며 뚜껑 안쪽을 누르자, 딸깍 소리와 함께 얇은 속뚜껑이 하나 더 열렸다.",
+            "ruby": "",
+            "trans": "Seo-yeon nửa tin nửa ngờ ấn vào phía trong nắp, cùng với tiếng 'cạch', một chiếc nắp phụ mỏng nữa mở ra.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그 안에는 작게 접힌 누런 종이가 들어 있었다.",
+            "ruby": "",
+            "trans": "Bên trong đó có một tờ giấy ngả vàng được gấp nhỏ lại.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "오래된 기차표였다.",
+            "ruby": "",
+            "trans": "Đó là một chiếc vé tàu cũ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "'경성역 → 부산, 1925년 10월 15일, 밤 12시 출발.'",
+            "ruby": "",
+            "trans": "'Ga Gyeongseong → Busan, ngày 15 tháng 10 năm 1925, khởi hành lúc 12 giờ đêm.'",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "표를 든 서연의 손이 떨렸다.",
+            "ruby": "",
+            "trans": "Bàn tay cầm vé của Seo-yeon run rẩy.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤의 말은 사실이었다.",
+            "ruby": "",
+            "trans": "Lời của Do-yoon là sự thật.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“표가 한 장뿐이네요.",
+            "ruby": "",
+            "trans": "“Chỉ có một tấm vé thôi.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "나머지 한 장은 아마 그 여자가 기다리던 사람이 갖고 있었겠죠.”",
+            "ruby": "",
+            "trans": "Tấm vé còn lại chắc là người mà cô gái đó đợi đã giữ nhỉ.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연은 고개를 저었다.",
+            "ruby": "",
+            "trans": "Seo-yeon lắc đầu.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“말이 안 돼요.",
+            "ruby": "",
+            "trans": "“Không thể nào.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "저희 할머니는 1952년생이에요.",
+            "ruby": "",
+            "trans": "Bà tôi sinh năm 1952.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "1925년에는 태어나지도 않으셨어요.”",
+            "ruby": "",
+            "trans": "Năm 1925 bà còn chưa sinh ra nữa cơ mà.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그렇다면 이 시계의 진짜 주인은 누구일까.",
+            "ruby": "",
+            "trans": "Nếu vậy thì chủ nhân thực sự của chiếc đồng hồ này là ai chứ.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그 순간 서연의 머릿속에 병원에서 들은 할머니의 마지막 말이 떠올랐다.",
+            "ruby": "",
+            "trans": "Khoảnh khắc đó, lời trăn trối của người bà nghe được ở bệnh viện chợt hiện lên trong tâm trí Seo-yeon.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“그 시계… 주인한테 꼭 돌려줘야 해…” “그때는 정신이 없으셔서 하신 말씀인 줄 알았어요.",
+            "ruby": "",
+            "trans": "“Chiếc đồng hồ đó… nhất định phải trả lại cho chủ nhân của nó…” “Lúc đó tôi cứ nghĩ là vì bà không còn tỉnh táo nên mới nói vậy.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그런데 정말 할머니 시계가 아니었던 거예요.”",
+            "ruby": "",
+            "trans": "Nhưng hóa ra nó thực sự không phải là đồng hồ của bà.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“도와주세요.",
+            "ruby": "",
+            "trans": "“Xin hãy giúp tôi với.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "할머니의 마지막 부탁을 꼭 들어 드리고 싶어요.”",
+            "ruby": "",
+            "trans": "Tôi nhất định muốn thực hiện thỉnh cầu cuối cùng của bà.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“물건의 기억은 자정부터 딱 한 시간 동안만 보여요.",
+            "ruby": "",
+            "trans": "“Ký ức của đồ vật chỉ hiển hiện đúng một tiếng đồng hồ tính từ nửa đêm thôi.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "내일 자정에 다시 와 주세요.”",
+            "ruby": "",
+            "trans": "Đêm mai vào lúc nửa đêm xin cô hãy quay lại đây.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤은 끝내 말하지 못했다.",
+            "ruby": "",
+            "trans": "Rốt cuộc Do-yoon đã không thể nói ra.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "시계 속의 그 여자를 자신이 밤마다 꿈에서 보고 있다는 사실을.",
+            "ruby": "",
+            "trans": "Sự thật rằng hằng đêm anh đều nhìn thấy người phụ nữ trong chiếc đồng hồ ở giấc mơ của mình.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "땡.",
+            "ruby": "",
+            "trans": "Keng.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "새벽 1시를 알리는 종이 울렸을 때 비는 그쳐 있었다.",
+            "ruby": "",
+            "trans": "Khi tiếng chuông báo 1 giờ sáng vang lên, mưa đã tạnh.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "책방을 나와 몇 걸음 걷던 서연은 무심코 뒤를 돌아보았다.",
+            "ruby": "",
+            "trans": "Bước ra khỏi hiệu sách đi được vài bước, Seo-yeon vô thức ngoảnh lại nhìn.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "불은 꺼져 있었고, 간판에는 〈물망서림〉 대신 '헌책방, 영업시간 오전 10시~오후 6시'라고 쓰여 있었다.",
+            "ruby": "",
+            "trans": "Đèn đã tắt, và trên biển hiệu thay vì dòng chữ 〈Hiệu sách Forget-Me-Not〉 thì lại viết là 'Sách cũ, giờ mở cửa 10:00 sáng ~ 6:00 chiều'.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "어디에나 있을 법한 평범한 헌책방이었다.",
+            "ruby": "",
+            "trans": "Đó là một hiệu sách cũ bình thường có thể bắt gặp ở bất cứ đâu.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "집에 돌아온 서연은 할머니의 유품 상자를 열었다.",
+            "ruby": "",
+            "trans": "Về đến nhà, Seo-yeon mở chiếc hộp đựng di vật của bà ra.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "맨 아래에 손때 묻은 수첩 한 권이 있었다.",
+            "ruby": "",
+            "trans": "Ở dưới đáy cùng có một cuốn sổ tay đã sờn dấu tay người.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "마지막 페이지를 펼친 순간, 서연은 숨이 멎는 것 같았다.",
+            "ruby": "",
+            "trans": "Khoảnh khắc mở trang cuối cùng ra, Seo-yeon như nín thở.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“1972년.",
+            "ruby": "",
+            "trans": "“Năm 1972.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "시계가 다시 움직이면, 물망서림을 찾아갈 것.”",
+            "ruby": "",
+            "trans": "Nếu chiếc đồng hồ chạy lại, hãy tìm đến Hiệu sách Forget-Me-Not.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          }
+        ],
+        "chunk": "나머지 한 장은 아마 그 여자가 기다리던 사람이 갖고 있었겠죠.",
+        "audioUrl": ""
+      },
+      "advanced": {
+        "chunkDesc": "Biểu hiện dùng để giả định một tình huống trong quá khứ và suy luận kết quả một cách logic. Cấu trúc là '-았/었다면 -았/었겠죠'. '품에 있다' là lối diễn đạt giàu tính văn học, gợi cảm giác trân trọng giữ gìn một đồ vật bên mình.",
+        "vocabDict": {
+          "핏기가 가신": {
+            "word": "핏기가 가시다",
+            "pron": "pit-kki-ga ga-si-da",
+            "pos": "Cụm động từ",
+            "meaning": "Mặt mày tái mét, cắt không còn giọt máu (do sợ hãi, mệt mỏi hoặc sốc)",
+            "example": "그는 충격적인 소식을 듣고 얼굴에 핏기가 가셨다.",
+            "exampleTrans": "Anh ấy nghe tin sốc xong mặt mày tái mét không còn giọt máu."
+          },
+          "미간을 짚었다": {
+            "word": "미간을 짚다",
+            "pron": "mi-gan-eul ji-ptta",
+            "pos": "Cụm động từ",
+            "meaning": "Day trán, bóp trán (vùng giữa hai đầu lông mày do đau đầu hoặc trăn trở)",
+            "example": "머리가 지끈거렸는지 그는 미간을 짚으며 한숨을 쉬었다.",
+            "exampleTrans": "Có vẻ bị đau đầu nên anh ấy vừa day trán vừa thở dài."
+          },
+          "기색이": {
+            "word": "기색",
+            "pron": "gi-saek",
+            "pos": "Danh từ",
+            "meaning": "Sắc thái, dấu hiệu biểu lộ trên nét mặt hay cử chỉ",
+            "example": "그의 얼굴에는 피곤한 기색이 역력했다.",
+            "exampleTrans": "Trên khuôn mặt anh ấy lộ rõ vẻ mệt mỏi."
+          },
+          "반신반의하며": {
+            "word": "반신반의하다",
+            "pron": "ban-sin-ban-ui-ha-da",
+            "pos": "Động từ / Tính từ",
+            "meaning": "Nửa tin nửa ngờ, bán tín bán nghi",
+            "example": "친구의 말을 반신반의하며 약속 장소로 나갔다.",
+            "exampleTrans": "Tôi vừa nửa tin nửa ngờ lời bạn nói vừa đi ra điểm hẹn."
+          },
+          "이중 덮개였다": {
+            "word": "이중 덮개",
+            "pron": "i-jung deop-gae",
+            "pos": "Danh từ",
+            "meaning": "Nắp hai lớp, lớp nắp đậy kép",
+            "example": "이 상자는 비밀스러운 물건을 숨기기 위한 이중 덮개로 되어 있다.",
+            "exampleTrans": "Chiếc hộp này có nắp hai lớp nhằm giấu những đồ vật bí mật."
+          },
+          "활자가": {
+            "word": "활자",
+            "pron": "hwal-jja",
+            "pos": "Danh từ",
+            "meaning": "Chữ in, con chữ bằng kim loại dùng trong in ấn",
+            "example": "오래된 고서에 세로로 인쇄된 활자가 매우 인상적이었다.",
+            "exampleTrans": "Những dòng chữ in dọc trong cuốn sách cổ xưa rất ấn tượng."
+          },
+          "섬망": {
+            "word": "섬망",
+            "pron": "seom-mang",
+            "pos": "Danh từ",
+            "meaning": "Trạng thái mê sảng, lẫn lộn (rối loạn tri giác tạm thời ở người bệnh nặng)",
+            "example": "할아버지는 고열로 인한 섬망 증세로 헛소리를 하셨다.",
+            "exampleTrans": "Ông tôi do bị sốt cao dẫn đến triệu chứng mê sảng nên đã nói lảm nhảm."
+          },
+          "정작": {
+            "word": "정작",
+            "pron": "jeong-jak",
+            "pos": "Phó từ",
+            "meaning": "Thực chất, trên thực tế (khi sự việc xảy ra khác với suy nghĩ hay mong đợi)",
+            "example": "열심히 준비했지만 정작 시험 당일에는 실수를 많이 했다.",
+            "exampleTrans": "Dù đã chuẩn bị rất chăm chỉ nhưng trên thực tế vào đúng ngày thi tôi lại mắc nhiều lỗi."
+          },
+          "이끌리듯": {
+            "word": "이끌리다",
+            "pron": "i-kkeul-li-da",
+            "pos": "Động từ",
+            "meaning": "Bị lôi cuốn, bị cuốn hút, như bị thôi thúc",
+            "example": "어디선가 들려오는 음악 소리에 이끌리듯 발걸음을 옮겼다.",
+            "exampleTrans": "Như bị thôi thúc bởi tiếng nhạc văng vẳng từ đâu đó, tôi cất bước đi theo."
+          },
+          "지극히": {
+            "word": "지극히",
+            "pron": "ji-geu-kki",
+            "pos": "Phó từ",
+            "meaning": "Hết sức, vô cùng, cực kỳ",
+            "example": "그것은 지극히 개인적인 문제이므로 간섭할 수 없다.",
+            "exampleTrans": "Đó là vấn đề hết sức cá nhân nên không thể can thiệp được."
+          }
+        },
+        "expressions": [
+          {
+            "ko": "-(으)ㄹ수록 (사람의 감정이 강하게 남아 있을수록 더 선명하게요.)",
+            "pron": "-(eu)l-su-rok",
+            "meaning": "Cấu trúc ngữ pháp 'càng... thì càng...'. Diễn tả mức độ của vế sau thay đổi tỉ lệ thuận theo sự gia tăng của hành động hay trạng thái ở vế trước.",
+            "examples": [
+              {
+                "ko": "책을 많이 읽을수록 어휘력이 풍부해집니다.",
+                "trans": "Càng đọc nhiều sách thì vốn từ vựng càng trở nên phong phú."
+              },
+              {
+                "ko": "시간이 지날수록 그 사람에 대한 그리움이 커졌다.",
+                "trans": "Thời gian càng trôi qua thì nỗi nhớ người ấy lại càng lớn dần."
+              }
+            ]
+          },
+          {
+            "ko": "-(으)ㄹ 리가 없다 (이 종이가 여기 있을 리가 없었다.)",
+            "pron": "-(eu)l ri-ga eop-tta",
+            "meaning": "Cấu trúc biểu thị sự phủ định tuyệt đối: 'không thể nào...', 'không có lý nào...'. Thể hiện sự tin tưởng chắc chắn rằng một sự việc không thể xảy ra dựa trên lý lẽ.",
+            "examples": [
+              {
+                "ko": "항상 정직하던 그가 그런 거짓말을 했을 리가 없다.",
+                "trans": "Một người luôn trung thực như anh ấy không có lý nào lại nói dối như vậy."
+              },
+              {
+                "ko": "아직 도착할 시간이 아니니 지금 문을 두드릴 리가 없어요.",
+                "trans": "Vẫn chưa đến giờ đến nơi nên không thể nào lại gõ cửa vào lúc này được."
+              }
+            ]
+          },
+          {
+            "ko": "-기만 하다 (표가 한 장뿐이네요 / 플라스틱 간판 하나가 걸려 있을 뿐이었다)",
+            "pron": "-gi-man ha-da / -(eu)l ppun-i-da",
+            "meaning": "Diễn đạt ý nghĩa giới hạn 'chỉ...', 'chỉ duy nhất...'. Trong bài học, sự kết hợp với danh từ + '뿐' hoặc động từ + '-기만 하다' nhấn mạnh việc không có gì khác ngoài điều được nhắc tới.",
+            "examples": [
+              {
+                "ko": "그는 아무런 대답도 없이 웃기만 했다.",
+                "trans": "Anh ấy không hề trả lời gì mà chỉ mỉm cười."
+              },
+              {
+                "ko": "우리는 그저 묵묵히 그 길을 걸었을 뿐이다.",
+                "trans": "Chúng tôi chỉ lặng lẽ bước đi trên con đường đó mà thôi."
+              }
+            ]
+          },
+          {
+            "ko": "-(으)ㄴ 줄로만 알다 (섬망 때문에 하신 말씀인 줄로만 알았어요.)",
+            "pron": "-(eu)n jul-lo-man al-da",
+            "meaning": "Cấu trúc diễn tả sự hiểu lầm trong quá khứ: 'cứ ngỡ rằng/tưởng rằng là...'. Dùng khi phát hiện ra sự thật khác hẳn với phán đoán ban đầu của bản thân.",
+            "examples": [
+              {
+                "ko": "그 소식이 사실인 줄로만 알고 크게 낙담했었다.",
+                "trans": "Tôi cứ ngỡ tin tức đó là sự thật nên đã vô cùng thất vọng."
+              },
+              {
+                "ko": "단순한 감기인 줄로만 알았는데 폐렴 진단을 받았다.",
+                "trans": "Tôi cứ tưởng chỉ là cảm cúm đơn thuần, ai ngờ bị chẩn đoán viêm phổi."
+              }
+            ]
+          },
+          {
+            "ko": "한자 표기 읽기(大正, 驛, 發) ('京城驛 發 釜山行 三等. 大正十四年')",
+            "pron": "Dae-jeong, yeok, bal (Gyeong-seong-yeok bal Bu-san-haeng sam-deung. Dae-jeong sip-sa-nyeon)",
+            "meaning": "Cách đọc các từ Hán-Hàn xuất hiện trên vé tàu cận đại: '京城驛' (Kinh Thành Dịch - Ga Gyeongseong cũ), '發' (Phát - khởi hành/xuất phát), '行' (Hành - hướng đi), '大正' (Đại Chính - niên hiệu Taisho của Nhật Bản 1912-1926).",
+            "examples": [
+              {
+                "ko": "서울발 부산행 KTX 열차가 곧 출발합니다.",
+                "trans": "Tàu KTX xuất phát từ Seoul đi Busan sắp sửa khởi hành."
+              },
+              {
+                "ko": "고문서에는 연도 대신 당시의 연호가 한자로 적혀 있다.",
+                "trans": "Trên các văn kiện cổ, thay vì năm dương lịch thì niên hiệu thời đó được ghi bằng chữ Hán."
+              }
+            ]
+          },
+          {
+            "ko": "관용 표현(미간을 짚다, 핏기가 가시다) (핏기가 가신 도윤의 얼굴을 살폈다 / 미간을 짚었다)",
+            "pron": "Gwan-yong pyo-hyeon: mi-gan-eul jip-tta, pit-kki-ga ga-si-da",
+            "meaning": "Các quán dụng ngữ miêu tả phản ứng cơ thể trước cú sốc hay căng thẳng: '미간을 짚다' (day vùng giữa lông mày khi trăn trở, đau đầu) và '핏기가 가시다' (mặt tái mét, mất sắc do sợ hãi hay chấn động).",
+            "examples": [
+              {
+                "ko": "너무 놀란 나머지 얼굴에서 순식간에 핏기가 가셨다.",
+                "trans": "Vì quá ngạc nhiên nên sắc mặt anh ấy tái mét đi trong chớp mắt."
+              },
+              {
+                "ko": "복잡한 서류를 검토하던 부장님은 피곤한 듯 미간을 짚었다.",
+                "trans": "Xem xét tập tài liệu phức tạp, trưởng phòng day trán vẻ mệt mỏi."
+              }
+            ]
+          }
+        ],
+        "roleplay": {
+          "situation": "Bạn tha thiết cầu xin Do-yoon giúp đỡ để hoàn thành tâm nguyện trăn trối của người bà đã khuất.",
+          "ko": "도와주세요. 할머니가 끝내 못 하신 일을 제가 대신 끝내 드리고 싶어요.",
+          "pron": "Do-wa-ju-se-yo. Hal-meo-ni-ga kkeut-nae mot ha-sin ir-eul je-ga dae-sin kkeut-nae deu-ri-go sip-eo-yo."
+        },
+        "quiz": [
+          {
+            "question": "Trong câu '이 종이가 여기 있을 리가 없었다', cấu trúc '-(으)ㄹ 리가 없다' mang ý nghĩa gì?",
+            "options": [
+              "Chắc chắn việc đó không thể nào xảy ra",
+              "Có khả năng cao việc đó đã xảy ra",
+              "Mong muốn việc đó đừng xảy ra",
+              "Hối hận vì việc đó đã xảy ra"
+            ],
+            "answer": 0,
+            "explanation": "'-(으)ㄹ 리가 없다' là cấu trúc diễn đạt niềm tin chắc chắn rằng không có lý nào hay không thể nào có chuyện đó xảy ra."
+          },
+          {
+            "question": "Từ nào sau đây đồng nghĩa với trạng thái 'mặt tái mét, cắt không còn giọt máu' do quá sốc hay mệt mỏi?",
+            "options": [
+              "기색이 완연하다",
+              "핏기가 가시다",
+              "미간을 짚다",
+              "반신반의하다"
+            ],
+            "answer": 1,
+            "explanation": "'핏기가 가시다' miêu tả tình trạng máu dồn đi nơi khác khiến mặt trở nên trắng bệch, tái mét do kinh hãi hoặc sốc."
+          },
+          {
+            "question": "Tấm vé tàu được tìm thấy bên trong chiếc đồng hồ có đặc điểm gì?",
+            "options": [
+              "Là vé khứ hồi gồm hai tấm đi Busan",
+              "Ghi ngày khởi hành vào năm 1952 sau khi bà ra đời",
+              "Chỉ có duy nhất một tấm xuất phát từ ga Gyeongseong vào năm 1925",
+              "Được kẹp công khai bên ngoài nắp đồng hồ"
+            ],
+            "answer": 2,
+            "explanation": "Tấm vé tàu chỉ có 1 tấm, ghi năm Taisho thứ 14 (1925), xuất phát từ ga Gyeongseong đi Busan và được giấu trong nắp phụ hai lớp mỏng như sợi tóc."
+          },
+          {
+            "question": "Cụm từ '섬망 때문에 하신 말씀인 줄로만 알았어요' thể hiện điều gì của người nói?",
+            "options": [
+              "Biết trước lời bà nói là một kế hoạch bí mật",
+              "Từng hiểu lầm lời trăn trối của bà chỉ là lời nói mê sảng vô thức",
+              "Trách móc vì bà không nói rõ sự thật sớm hơn",
+              "Khẳng định bà của mình bị mất trí nhớ hoàn toàn"
+            ],
+            "answer": 1,
+            "explanation": "Cấu trúc '-(으)ㄴ 줄로만 알다' diễn tả việc người nói đã ngỡ rằng đó chỉ là lời nói mê sảng (섬망) do bệnh nặng, nhưng giờ nhận ra sự thật hoàn toàn khác."
+          }
+        ],
+        "sentences": [
+          {
+            "ko": "12시 1분.",
+            "ruby": "",
+            "trans": "12 giờ 1 phút.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "괘종시계의 울림마저 가라앉자 책방 안에는 처마를 두드리는 빗소리만 남았다.",
+            "ruby": "",
+            "trans": "Ngay khi tiếng chuông đồng hồ quả lắc lắng xuống, bên trong hiệu sách chỉ còn lại tiếng mưa gõ tí tách trên mái hiên.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연은 핏기가 가신 도윤의 얼굴을 살폈다.",
+            "ruby": "",
+            "trans": "Seo-yeon quan sát gương mặt cắt không còn giọt máu của Do-yoon.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“방금… 무슨 일이 있었던 거예요?",
+            "ruby": "",
+            "trans": "“Vừa rồi… đã xảy ra chuyện gì vậy ạ?",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "꼭 귀신이라도 본 사람 같아요.”",
+            "ruby": "",
+            "trans": "Trông anh hệt như người vừa nhìn thấy ma vậy.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤은 안경을 벗어 미간을 짚었다.",
+            "ruby": "",
+            "trans": "Do-yoon tháo kính ra rồi day giữa hai đầu lông mày.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "한참의 침묵 끝에, 그는 오랫동안 누구에게도 하지 않았던 말을 꺼냈다.",
+            "ruby": "",
+            "trans": "Sau một hồi im lặng thật lâu, anh mới mở lời về điều đã giấu kín bấy lâu nay với tất cả mọi người.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“믿기 어려우시겠지만… 저는 자정이 되면 오래된 물건에 스며 있는 기억을 봅니다.",
+            "ruby": "",
+            "trans": "“Dù có thể cô sẽ khó tin… nhưng cứ đến nửa đêm là tôi lại nhìn thấy ký ức thấm đượm trong những món đồ cổ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "사람의 감정이 강하게 남아 있을수록 더 선명하게요.”",
+            "ruby": "",
+            "trans": "Cảm xúc của con người lưu lại càng mãnh liệt thì ký ức ấy lại càng hiện lên rõ nét hơn.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“지금… 농담하시는 거죠?”",
+            "ruby": "",
+            "trans": "“Bây giờ… anh đang nói đùa đấy à?”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연의 웃음은 반쯤에서 굳었다.",
+            "ruby": "",
+            "trans": "Nụ cười của Seo-yeon ngưng bặt nửa chừng.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤의 눈빛에는 농담의 기색이 조금도 없었다.",
+            "ruby": "",
+            "trans": "Trong ánh mắt của Do-yoon hoàn toàn không có một chút sắc thái đùa cợt nào.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“비에 젖은 경성역이었어요.",
+            "ruby": "",
+            "trans": "“Đó là ga Gyeongseong ướt sũng dưới cơn mưa.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "한 여자가 이 시계를 쥐고 누군가를 기다리고 있었죠.",
+            "ruby": "",
+            "trans": "Một người phụ nữ nắm chặt chiếc đồng hồ này và đứng chờ ai đó.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그러다 무언가를 작게 접어서 시계 속에 밀어 넣었어요.",
+            "ruby": "",
+            "trans": "Rồi người đó gấp nhỏ một thứ gì đó và nhét sâu vào bên trong đồng hồ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "뚜껑 안쪽 가장자리를 한번 눌러 보시겠어요?”",
+            "ruby": "",
+            "trans": "Cô thử nhấn vào phần mép trong của nắp xem sao nhé?”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "반신반의하며 엄지로 안쪽 가장자리를 누르자, 딸깍 소리와 함께 머리카락만큼 얇은 속뚜껑이 들렸다.",
+            "ruby": "",
+            "trans": "Vừa nửa tin nửa ngờ vừa dùng ngón tay cái ấn vào mép trong, cùng với một tiếng ‘tách’, chiếc nắp phụ mỏng dính như sợi tóc liền bật mở.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "시계방 노인조차 몰랐던 이중 덮개였다.",
+            "ruby": "",
+            "trans": "Đó là một nắp đậy hai lớp mà ngay cả ông lão thợ sửa đồng hồ cũng không hề hay biết.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그 틈에 누렇게 바랜 종이 한 장이 접혀 있었다.",
+            "ruby": "",
+            "trans": "Trong khe hở đó, có một mảnh giấy ố vàng đang được gấp lại.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "조심스레 펼치자 세로로 박힌 활자가 드러났다.",
+            "ruby": "",
+            "trans": "Khi cẩn thận mở ra, những dòng chữ in xếp theo chiều dọc dần lộ rõ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "'京城驛 發 釜山行 三等.",
+            "ruby": "",
+            "trans": "'京城驛 發 釜山行 三等. (Ga Gyeongseong khởi hành, hướng Busan, hạng ba.)",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "大正十四年 十月 十五日 夜十二時.'",
+            "ruby": "",
+            "trans": "大正十四年 十月 十五日 夜十二時.' (Năm Taisho thứ 14, ngày 15 tháng 10, 12 giờ đêm.)",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“다이쇼 14년이면… 1925년이네요.",
+            "ruby": "",
+            "trans": "“Năm Taisho thứ 14… tức là năm 1925.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "10월 15일 밤 12시, 경성역에서 부산으로 가는 기차표예요.”",
+            "ruby": "",
+            "trans": "Đó là vé tàu đi từ ga Gyeongseong đến Busan vào lúc 12 giờ đêm ngày 15 tháng 10.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤의 설명을 듣는 서연의 손끝이 가늘게 떨렸다.",
+            "ruby": "",
+            "trans": "Lắng nghe lời giải thích của Do-yoon, đầu ngón tay của Seo-yeon run rẩy khẽ khàng.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그가 지어낸 이야기라면 이 종이가 여기 있을 리가 없었다.",
+            "ruby": "",
+            "trans": "Nếu câu chuyện này là do anh ta bịa ra, thì mảnh giấy này không thể nào lại ở đây được.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“표가 한 장뿐이네요.",
+            "ruby": "",
+            "trans": "“Chỉ có duy nhất một tấm vé thôi.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "둘이 함께 떠나기로 했다면, 나머지 한 장은 그녀가 기다리던 사람의 품에 있었겠죠.”",
+            "ruby": "",
+            "trans": "Nếu hai người định cùng nhau rời đi, thì tấm vé còn lại chắc hẳn đã nằm trong ngực áo của người mà cô ấy chờ đợi.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“그런데 이상해요.”",
+            "ruby": "",
+            "trans": "“Nhưng mà lạ thật đấy.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "서연은 표에서 눈을 떼지 못한 채 말했다.",
+            "ruby": "",
+            "trans": "Seo-yeon vừa nói mà mắt vẫn không rời khỏi tấm vé.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“할머니는 1952년생이세요.",
+            "ruby": "",
+            "trans": "“Bà em sinh năm 1952 cơ mà.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "1925년이면 태어나시기도 전이에요.”",
+            "ruby": "",
+            "trans": "Năm 1925 thì thậm chí bà còn chưa ra đời.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "할머니가 평생 품고 다닌 시계가 정작 할머니의 것이 아니었다면.",
+            "ruby": "",
+            "trans": "Nếu chiếc đồng hồ mà bà trân quý mang theo suốt cả cuộc đời thực chất không phải là của bà.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그제야 석 달 전 병실에서 들은 할머니의 마지막 말이 전혀 다른 무게로 되살아났다.",
+            "ruby": "",
+            "trans": "Mãi đến lúc này, những lời trăn trối của bà nghe được trong phòng bệnh ba tháng trước mới sống dậy với một sức nặng hoàn toàn khác biệt.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "산소마스크 너머에서, 마른 손이 서연의 손목을 붙들었었다.",
+            "ruby": "",
+            "trans": "Từ phía sau chiếc mặt nạ dưỡng khí, bàn tay gầy guộc đã nắm chặt lấy cổ tay Seo-yeon.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“그 시계… 주인한테… 꼭 돌려줘야 해…” “섬망 때문에 하신 말씀인 줄로만 알았어요.",
+            "ruby": "",
+            "trans": "“Chiếc đồng hồ đó… phải trả lại… cho chủ nhân của nó…” “Em cứ ngỡ đó chỉ là những lời bà nói mê sảng.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그런데 할머니는… 누군가의 시계를 평생 맡아 두고 계셨던 거예요.”",
+            "ruby": "",
+            "trans": "Nhưng hóa ra bà… đã giữ hộ chiếc đồng hồ của ai đó suốt cả một đời.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“도와주세요.",
+            "ruby": "",
+            "trans": "“Xin hãy giúp em với.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "할머니가 끝내 못 하신 일을 제가 대신 끝내 드리고 싶어요.”",
+            "ruby": "",
+            "trans": "Em muốn thay bà hoàn thành việc mà đến cuối cùng bà vẫn chưa làm xong.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "도윤은 잠시 시계를 내려다보았다.",
+            "ruby": "",
+            "trans": "Do-yoon khẽ nhìn xuống chiếc đồng hồ một lúc.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“물건의 기억은 자정부터 딱 한 시간 동안만 열립니다.",
+            "ruby": "",
+            "trans": "“Ký ức của đồ vật chỉ mở ra đúng một tiếng đồng hồ kể từ nửa đêm thôi.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "내일 자정에 다시 와 주세요.”",
+            "ruby": "",
+            "trans": "Đêm mai vào lúc nửa đêm, cô hãy quay lại đây nhé.”",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "그러나 그는 끝내 한 가지를 말하지 않았다.",
+            "ruby": "",
+            "trans": "Thế nhưng, đến cuối cùng anh vẫn không nói ra một điều.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "환영 속에서 등을 돌리고 서 있던 그 여인을, 자신이 지난 몇 년간 잠 못 드는 밤마다 꿈속에서 마주해 왔다는 사실을.",
+            "ruby": "",
+            "trans": "Rằng người phụ nữ đứng quay lưng trong ảo ảnh ấy, chính là người mà suốt mấy năm qua anh luôn đối mặt trong những giấc mơ mỗi đêm mất ngủ.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "땡.",
+            "ruby": "",
+            "trans": "Bính.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "새벽 1시를 알리는 단 한 번의 울림과 함께, 거짓말처럼 비가 그쳤다.",
+            "ruby": "",
+            "trans": "Cùng với một tiếng chuông duy nhất báo hiệu 1 giờ sáng, cơn mưa tạnh hẳn như một lời nói dối.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "골목을 몇 걸음 걸어 나가던 서연은 무언가에 이끌리듯 뒤를 돌아보았다.",
+            "ruby": "",
+            "trans": "Bước ra ngõ được vài bước, Seo-yeon như bị điều gì đó thôi thúc mà ngoảnh đầu nhìn lại.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "책방의 불은 이미 꺼져 있었다.",
+            "ruby": "",
+            "trans": "Đèn trong hiệu sách đã tắt tự lúc nào.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "勿忘書林이라 적힌 나무 간판이 있던 자리에는 플라스틱 간판 하나가 걸려 있을 뿐이었다.",
+            "ruby": "",
+            "trans": "Nơi từng treo biển hiệu gỗ khắc chữ 勿忘書林 (Vật Vong Thư Lâm) giờ chỉ còn trơ trọi một tấm biển nhựa.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "'헌책방, 영업시간 오전 10시~오후 6시.'",
+            "ruby": "",
+            "trans": "'Hiệu sách cũ, giờ mở cửa từ 10 giờ sáng đến 6 giờ chiều.'",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "어느 동네에나 있을 법한, 지극히 평범한 헌책방이었다.",
+            "ruby": "",
+            "trans": "Đó là một hiệu sách cũ bình thường đến cùng cực, có thể bắt gặp ở bất kỳ góc phố nào.",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "집에 돌아온 서연은 장례 이후 한 번도 열지 못했던 할머니의 유품 상자를 꺼냈다.",
+            "ruby": "",
+            "trans": "Trở về nhà, Seo-yeon mở chiếc hộp di vật của bà mà cô chưa từng dám chạm vào kể từ sau tang lễ.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "바랜 사진들과 돋보기 아래에 모서리가 닳은 수첩 한 권이 있었다.",
+            "ruby": "",
+            "trans": "Dưới những bức ảnh đã phai màu và chiếc kính lúp, có một cuốn sổ tay sờn gáy.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "무심코 펼친 마지막 페이지에서 서연의 손이 멈췄다.",
+            "ruby": "",
+            "trans": "Vô tình lật đến trang cuối cùng, bàn tay Seo-yeon bỗng khựng lại.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "떨리는 필체로 꾹꾹 눌러 쓴 한 줄이었다.",
+            "ruby": "",
+            "trans": "Đó là một dòng chữ được nắn nót viết từng nét bằng nét bút run rẩy.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "“1972년.",
+            "ruby": "",
+            "trans": "“Năm 1972.",
+            "paraEnd": false,
+            "start": 0,
+            "end": 0
+          },
+          {
+            "ko": "시계가 다시 움직이면, 물망서림을 찾아갈 것.”",
+            "ruby": "",
+            "trans": "Nếu chiếc đồng hồ chuyển động trở lại, hãy tìm đến Vật Vong Thư Lâm.”",
+            "paraEnd": true,
+            "start": 0,
+            "end": 0
+          }
+        ],
+        "chunk": "둘이 함께 떠나기로 했다면, 나머지 한 장은 그녀가 기다리던 사람의 품에 있었겠죠.",
+        "audioUrl": ""
+      }
+    },
+    "ep": 2,
+    "status": "Published",
+    "shortsId": ""
   }
 ]
